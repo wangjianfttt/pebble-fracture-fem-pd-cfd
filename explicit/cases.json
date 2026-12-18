@@ -1,0 +1,122 @@
+{
+  "base": {
+    "points": 4224,
+    "dt_ps": 62.5,
+    "shape": [
+      32,
+      24,
+      56
+    ],
+    "end": 48000,
+    "source": {
+      "build.py": "source/base/build.py",
+      "caps.npz": "source/base/caps.npz",
+      "cell.cpp": "source/base/cell.cpp",
+      "damage134.cpp": "source/base/damage134.cpp",
+      "fe.py": "source/base/fe.py",
+      "fem.npz": "source/base/fem.npz",
+      "gas.py": "source/base/gas.py",
+      "geometry.py": "source/base/geometry.py",
+      "inputs.json": "source/base/inputs.json",
+      "local.py": "source/base/local.py",
+      "physics.py": "source/base/physics.py",
+      "run.py": "source/base/run.py",
+      "seal2327.py": "source/base/seal2327.py",
+      "shell.py": "source/base/shell.py",
+      "solid.npz": "source/base/solid.npz",
+      "solid.py": "source/base/solid.py",
+      "symmetric.py": "source/base/symmetric.py",
+      "wave.cpp": "source/base/wave.cpp"
+    }
+  },
+  "fine": {
+    "points": 7208,
+    "dt_ps": 62.5,
+    "shape": [
+      32,
+      24,
+      56
+    ],
+    "end": 48000,
+    "source": {
+      "build.py": "source/fine/build.py",
+      "caps.npz": "source/base/caps.npz",
+      "cell.cpp": "source/base/cell.cpp",
+      "damage134.cpp": "source/base/damage134.cpp",
+      "fe.py": "source/base/fe.py",
+      "fem.npz": "source/base/fem.npz",
+      "gas.py": "source/base/gas.py",
+      "geometry.py": "source/base/geometry.py",
+      "inputs.json": "source/fine/inputs.json",
+      "local.py": "source/base/local.py",
+      "physics.py": "source/base/physics.py",
+      "run.py": "source/fine/run.py",
+      "seal2327.py": "source/base/seal2327.py",
+      "shell.py": "source/base/shell.py",
+      "solid.npz": "source/fine/solid.npz",
+      "solid.py": "source/fine/solid.py",
+      "symmetric.py": "source/base/symmetric.py",
+      "wave.cpp": "source/base/wave.cpp"
+    }
+  },
+  "grid": {
+    "points": 4224,
+    "dt_ps": 62.5,
+    "shape": [
+      40,
+      30,
+      70
+    ],
+    "end": 48000,
+    "source": {
+      "build.py": "source/base/build.py",
+      "caps.npz": "source/base/caps.npz",
+      "cell.cpp": "source/base/cell.cpp",
+      "damage134.cpp": "source/base/damage134.cpp",
+      "fe.py": "source/base/fe.py",
+      "fem.npz": "source/base/fem.npz",
+      "gas.py": "source/base/gas.py",
+      "geometry.py": "source/grid/geometry.py",
+      "inputs.json": "source/grid/inputs.json",
+      "local.py": "source/base/local.py",
+      "physics.py": "source/base/physics.py",
+      "run.py": "source/grid/run.py",
+      "seal2327.py": "source/base/seal2327.py",
+      "shell.py": "source/base/shell.py",
+      "solid.npz": "source/base/solid.npz",
+      "solid.py": "source/grid/solid.py",
+      "symmetric.py": "source/base/symmetric.py",
+      "wave.cpp": "source/base/wave.cpp"
+    }
+  },
+  "time": {
+    "points": 4224,
+    "dt_ps": 31.25,
+    "shape": [
+      32,
+      24,
+      56
+    ],
+    "end": 96000,
+    "source": {
+      "build.py": "source/base/build.py",
+      "caps.npz": "source/base/caps.npz",
+      "cell.cpp": "source/base/cell.cpp",
+      "damage134.cpp": "source/base/damage134.cpp",
+      "fe.py": "source/base/fe.py",
+      "fem.npz": "source/base/fem.npz",
+      "gas.py": "source/base/gas.py",
+      "geometry.py": "source/time/geometry.py",
+      "inputs.json": "source/time/inputs.json",
+      "local.py": "source/base/local.py",
+      "physics.py": "source/base/physics.py",
+      "run.py": "source/time/run.py",
+      "seal2327.py": "source/base/seal2327.py",
+      "shell.py": "source/base/shell.py",
+      "solid.npz": "source/base/solid.npz",
+      "solid.py": "source/time/solid.py",
+      "symmetric.py": "source/base/symmetric.py",
+      "wave.cpp": "source/base/wave.cpp"
+    }
+  }
+}

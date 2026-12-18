@@ -1,0 +1,15 @@
+{
+  "title": "Pressure work at moving interfaces in coupled simulations of pebble fracture and compressible flow: numerical data and code",
+  "upload_type": "software",
+  "description": "Numerical results and source code for pressure transfer between a compressible gas and a fracturing solid. The examples include an independent wave solution for an elastic rod and two bonded points, and a peridynamic pebble compressed between two finite element neighbours in helium. The archive includes mesh inputs, selected time histories, scripts for comparing pressure transfer methods and checks of the reported values. All rights reserved. Public access for inspection. No open license is granted.",
+  "creators": [
+    {"name": "Wang, Jian", "affiliation": "Anhui University of Science and Technology and Institute of Plasma Physics, Hefei Institutes of Physical Science, Chinese Academy of Sciences"},
+    {"name": "Gu, Jiankun", "affiliation": "Anhui University of Science and Technology"},
+    {"name": "Wu, Qigang", "affiliation": "Institute of Plasma Physics, Hefei Institutes of Physical Science, Chinese Academy of Sciences"},
+    {"name": "Lei, Mingzhun", "affiliation": "Institute of Plasma Physics, Hefei Institutes of Physical Science, Chinese Academy of Sciences"},
+    {"name": "Shen, Gang", "affiliation": "Anhui University of Science and Technology"}
+  ],
+  "keywords": ["Peridynamics", "Finite elements", "Compressible flow", "Fracture", "Pressure work"],
+  "license": "other-closed",
+  "access_right": "open"
+}

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.so
+.DS_Store
+.venv/
+results/
+rod/rod.csv

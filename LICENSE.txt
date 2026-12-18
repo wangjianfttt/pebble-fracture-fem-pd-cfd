@@ -1,0 +1,5 @@
+Copyright 2026 Jian Wang, Jiankun Gu, Qigang Wu, Mingzhun Lei and Gang Shen.
+All rights reserved.
+
+The code and data are publicly accessible for inspection. No open source or
+open data license is granted. For other uses, please contact the authors.

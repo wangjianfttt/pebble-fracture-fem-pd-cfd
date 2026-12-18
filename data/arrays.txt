@@ -1,0 +1,53 @@
+F1_geometry.npz B (6016, 6) float64
+F1_geometry.npz x (4944, 3) float64
+F2_geometry.npz B (4224, 6) float64
+F2_geometry.npz X (4224, 3) float64
+F2_geometry.npz rank (4224,) int64
+F2_geometry.npz A (9, 11) float64
+F2_geometry.npz d (3,) float64
+F2_geometry.npz T () float64
+F2_geometry.npz alpha () float64
+F3_geometry.npz rect (110, 5) float64
+F3_geometry.npz bounds (4,) float64
+F3_geometry.npz point (3, 3) float64
+F3_geometry.npz weights (3,) float64
+F3_geometry.npz forces (3,) float64
+F3_geometry.npz delta (3,) float64
+F3_geometry.npz row (17,) float64
+F3_geometry.npz grid (4,) float64
+F8_pieces.npz 4224_cell_1311_0 (3438,) int64
+F8_pieces.npz 4224_cell_1311_1 (2380,) int64
+F8_pieces.npz 4224_cell_1311_2 (1058,) int64
+F8_pieces.npz 4224_cell_10488_0 (1994,) int64
+F8_pieces.npz 4224_cell_10488_1 (1086,) int64
+F8_pieces.npz 4224_cell_10488_2 (908,) int64
+F8_pieces.npz 4224_cell_83904_0 (3411,) int64
+F8_pieces.npz 4224_cell_83904_1 (1783,) int64
+F8_pieces.npz 4224_cell_83904_2 (1628,) int64
+F8_pieces.npz 4224_wave_1311_0 (3428,) int64
+F8_pieces.npz 4224_wave_1311_1 (2338,) int64
+F8_pieces.npz 4224_wave_1311_2 (1090,) int64
+F8_pieces.npz 4224_wave_10488_0 (3317,) int64
+F8_pieces.npz 4224_wave_10488_1 (2272,) int64
+F8_pieces.npz 4224_wave_10488_2 (1045,) int64
+F8_pieces.npz 4224_wave_83904_0 (2751,) int64
+F8_pieces.npz 4224_wave_83904_1 (1785,) int64
+F8_pieces.npz 4224_wave_83904_2 (966,) int64
+F8_pieces.npz 7208_cell_1311_0 (4633,) int64
+F8_pieces.npz 7208_cell_1311_1 (3083,) int64
+F8_pieces.npz 7208_cell_1311_2 (1550,) int64
+F8_pieces.npz 7208_cell_10488_0 (6051,) int64
+F8_pieces.npz 7208_cell_10488_1 (3083,) int64
+F8_pieces.npz 7208_cell_10488_2 (2968,) int64
+F8_pieces.npz 7208_cell_83904_0 (6164,) int64
+F8_pieces.npz 7208_cell_83904_1 (4552,) int64
+F8_pieces.npz 7208_cell_83904_2 (1612,) int64
+F8_pieces.npz 7208_wave_1311_0 (6038,) int64
+F8_pieces.npz 7208_wave_1311_1 (3068,) int64
+F8_pieces.npz 7208_wave_1311_2 (2970,) int64
+F8_pieces.npz 7208_wave_10488_0 (4589,) int64
+F8_pieces.npz 7208_wave_10488_1 (3075,) int64
+F8_pieces.npz 7208_wave_10488_2 (1514,) int64
+F8_pieces.npz 7208_wave_83904_0 (4609,) int64
+F8_pieces.npz 7208_wave_83904_1 (3038,) int64
+F8_pieces.npz 7208_wave_83904_2 (1571,) int64

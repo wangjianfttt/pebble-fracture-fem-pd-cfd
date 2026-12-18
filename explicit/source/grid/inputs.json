@@ -1,0 +1,17 @@
+{
+  "points": 4224,
+  "spacing_m": 2.5e-05,
+  "point_volume_m3": 1.5494755433188294e-14,
+  "pairs": 412968,
+  "nearest": 11724,
+  "horizon_m": 9.421875000000001e-05,
+  "kc_N_m": 640000.0,
+  "dt_ps": 62.5,
+  "exchange_ps": 62.5,
+  "gas_shape": [
+    40,
+    30,
+    70
+  ],
+  "steps": 48000
+}
