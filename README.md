@@ -1,14 +1,22 @@
-# Pressure work at moving interfaces in coupled simulations of pebble fracture and compressible flow
-
-Numerical data and code for a model coupling finite elements, peridynamics and compressible flow. The examples cover pressure transfer to two bonded points and fracture of a pebble between two elastic neighbours.
+# Pressure transfer across moving fluid–solid interfaces reconstructed from material points
 
 Jian Wang, Jiankun Gu, Qigang Wu, Mingzhun Lei and Gang Shen
 
-## Scope
+## Version 1.1.0
+
+The [data and code guide](moving_faces/README.md) relates the results to the nine tables and fifteen figures. The new calculations compare the distribution of pressure during a time step and the separation of the central pebble. To check the new data without starting a simulation, run the following command from the repository root.
+
+    python3 -B moving_faces/check.py
+
+The [version history on Zenodo](https://doi.org/10.5281/zenodo.25367235) includes the [original release](https://doi.org/10.5281/zenodo.25367236). Access is public for inspection. The authors reserve all rights.
+
+## Original calculations
+
+The numbering in the following instructions and in data/README.txt refers to version 1.0.0.
 
 A moving face can transfer pressure to different material points within one time step. The rod problem compares the resulting impulses with an independent wave solution. The three spheres provide a second test in which bonds fail, new surfaces appear and helium enters the gaps.
 
-The archive includes the solver sources for these two coupled problems and the selected results described in [the data guide](data/README.txt). The steel plate and single pebble comparisons are supplied as numerical histories. The full three-dimensional fields, the manuscript and experimental curves from other publications are excluded.
+The archive includes the solver sources for these two coupled problems and the selected results described in [the original data guide](data/README.txt). The steel plate and single pebble comparisons are supplied as numerical histories. The full three-dimensional fields, the manuscript and experimental curves from other publications are excluded.
 
 ## Check the archived results
 

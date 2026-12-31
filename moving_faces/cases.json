@@ -1,0 +1,372 @@
+{
+  "point14_1311_cell_MS": {
+    "files": {
+      "fe.py": "three_spheres/ED_4224_10488/fe.py",
+      "midcontact.py": "three_spheres/MD/midcontact.py",
+      "midgeom.py": "three_spheres/MD/midgeom.py",
+      "midsolid.py": "three_spheres/MD/midsolid.py",
+      "gas.py": "three_spheres/ED_4224_10488/gas.py",
+      "shell.py": "three_spheres/ED_4224_10488/shell.py",
+      "local.py": "three_spheres/ED_4224_10488/local.py",
+      "seal2327.py": "three_spheres/ED_4224_10488/seal2327.py",
+      "symmetric.py": "three_spheres/ED_4224_10488/symmetric.py",
+      "mid.py": "moving_faces/src/point14/1311/mid.py",
+      "caps.npz": "three_spheres/ED_4224_10488/caps.npz",
+      "inputs.json": "three_spheres/ED_4224_10488/inputs.json",
+      "fem.npz": "three_spheres/MD/fem.npz",
+      "solid.npz": "three_spheres/ED_4224_10488/solid.npz",
+      "midbond.cpp": "three_spheres/MD/midbond.cpp",
+      "cell.cpp": "moving_faces/src/point14/cell.cpp",
+      "wave.cpp": "moving_faces/src/point14/wave.cpp"
+    },
+    "gas": "cell",
+    "environment": {
+      "SAMPLE": "1",
+      "HALF_UM": "7"
+    }
+  },
+  "point14_1311_cell_MD": {
+    "files": {
+      "fe.py": "three_spheres/ED_4224_10488/fe.py",
+      "gas.py": "three_spheres/ED_4224_10488/gas.py",
+      "local.py": "three_spheres/ED_4224_10488/local.py",
+      "seal2327.py": "three_spheres/ED_4224_10488/seal2327.py",
+      "shell.py": "three_spheres/ED_4224_10488/shell.py",
+      "symmetric.py": "three_spheres/ED_4224_10488/symmetric.py",
+      "fem.npz": "three_spheres/MD/fem.npz",
+      "caps.npz": "three_spheres/ED_4224_10488/caps.npz",
+      "solid.npz": "three_spheres/ED_4224_10488/solid.npz",
+      "cell.cpp": "three_spheres/ED_4224_10488/cell.cpp",
+      "wave.cpp": "three_spheres/MD/wave.cpp",
+      "mid.py": "three_spheres/MD/mid.py",
+      "midgeom.py": "three_spheres/MD/midgeom.py",
+      "midcontact.py": "three_spheres/MD/midcontact.py",
+      "midsolid.py": "three_spheres/MD/midsolid.py",
+      "midbond.cpp": "three_spheres/MD/midbond.cpp",
+      "inputs.json": "three_spheres/ED_4224_10488/inputs.json"
+    },
+    "gas": "cell",
+    "environment": {
+      "SAMPLE": "0",
+      "HALF_UM": "7"
+    }
+  },
+  "point14_1311_wave_MS": {
+    "files": {
+      "fe.py": "three_spheres/ED_4224_10488/fe.py",
+      "midcontact.py": "three_spheres/MD/midcontact.py",
+      "midgeom.py": "three_spheres/MD/midgeom.py",
+      "midsolid.py": "three_spheres/MD/midsolid.py",
+      "gas.py": "three_spheres/ED_4224_10488/gas.py",
+      "shell.py": "three_spheres/ED_4224_10488/shell.py",
+      "local.py": "three_spheres/ED_4224_10488/local.py",
+      "seal2327.py": "three_spheres/ED_4224_10488/seal2327.py",
+      "symmetric.py": "three_spheres/ED_4224_10488/symmetric.py",
+      "mid.py": "moving_faces/src/point14/1311/mid.py",
+      "caps.npz": "three_spheres/ED_4224_10488/caps.npz",
+      "inputs.json": "three_spheres/ED_4224_10488/inputs.json",
+      "fem.npz": "three_spheres/MD/fem.npz",
+      "solid.npz": "three_spheres/ED_4224_10488/solid.npz",
+      "midbond.cpp": "three_spheres/MD/midbond.cpp",
+      "cell.cpp": "moving_faces/src/point14/cell.cpp",
+      "wave.cpp": "moving_faces/src/point14/wave.cpp"
+    },
+    "gas": "wave",
+    "environment": {
+      "SAMPLE": "1",
+      "HALF_UM": "7"
+    }
+  },
+  "point14_1311_wave_MD": {
+    "files": {
+      "fe.py": "three_spheres/ED_4224_10488/fe.py",
+      "gas.py": "three_spheres/ED_4224_10488/gas.py",
+      "local.py": "three_spheres/ED_4224_10488/local.py",
+      "seal2327.py": "three_spheres/ED_4224_10488/seal2327.py",
+      "shell.py": "three_spheres/ED_4224_10488/shell.py",
+      "symmetric.py": "three_spheres/ED_4224_10488/symmetric.py",
+      "fem.npz": "three_spheres/MD/fem.npz",
+      "caps.npz": "three_spheres/ED_4224_10488/caps.npz",
+      "solid.npz": "three_spheres/ED_4224_10488/solid.npz",
+      "cell.cpp": "three_spheres/ED_4224_10488/cell.cpp",
+      "wave.cpp": "three_spheres/MD/wave.cpp",
+      "mid.py": "three_spheres/MD/mid.py",
+      "midgeom.py": "three_spheres/MD/midgeom.py",
+      "midcontact.py": "three_spheres/MD/midcontact.py",
+      "midsolid.py": "three_spheres/MD/midsolid.py",
+      "midbond.cpp": "three_spheres/MD/midbond.cpp",
+      "inputs.json": "three_spheres/ED_4224_10488/inputs.json"
+    },
+    "gas": "wave",
+    "environment": {
+      "SAMPLE": "0",
+      "HALF_UM": "7"
+    }
+  },
+  "disk14_1311_cell_MD": {
+    "files": {
+      "fe.py": "three_spheres/ED_4224_10488/fe.py",
+      "midcontact.py": "three_spheres/MD/midcontact.py",
+      "midgeom.py": "three_spheres/MD/midgeom.py",
+      "midsolid.py": "three_spheres/MD/midsolid.py",
+      "gas.py": "three_spheres/ED_4224_10488/gas.py",
+      "shell.py": "three_spheres/ED_4224_10488/shell.py",
+      "local.py": "three_spheres/ED_4224_10488/local.py",
+      "seal2327.py": "three_spheres/ED_4224_10488/seal2327.py",
+      "symmetric.py": "three_spheres/ED_4224_10488/symmetric.py",
+      "mid.py": "moving_faces/src/disk14/1311/mid.py",
+      "caps.npz": "three_spheres/ED_4224_10488/caps.npz",
+      "inputs.json": "three_spheres/ED_4224_10488/inputs.json",
+      "fem.npz": "three_spheres/MD/fem.npz",
+      "solid.npz": "three_spheres/ED_4224_10488/solid.npz",
+      "midbond.cpp": "three_spheres/MD/midbond.cpp",
+      "cell.cpp": "three_spheres/ED_4224_10488/cell.cpp",
+      "patch.py": "moving_faces/src/patch.py",
+      "closure.py": "moving_faces/src/closure.py"
+    },
+    "gas": "cell",
+    "environment": {
+      "SAMPLE": "0",
+      "HALF_UM": "7"
+    }
+  },
+  "disk24_1311_cell_MS": {
+    "files": {
+      "fe.py": "three_spheres/ED_4224_10488/fe.py",
+      "midcontact.py": "three_spheres/MD/midcontact.py",
+      "midgeom.py": "three_spheres/MD/midgeom.py",
+      "midsolid.py": "moving_faces/src/disk24/1311/midsolid.py",
+      "gas.py": "three_spheres/ED_4224_10488/gas.py",
+      "shell.py": "three_spheres/ED_4224_10488/shell.py",
+      "local.py": "three_spheres/ED_4224_10488/local.py",
+      "seal2327.py": "three_spheres/ED_4224_10488/seal2327.py",
+      "symmetric.py": "three_spheres/ED_4224_10488/symmetric.py",
+      "mid.py": "moving_faces/src/disk24/1311/mid.py",
+      "caps.npz": "three_spheres/ED_4224_10488/caps.npz",
+      "inputs.json": "three_spheres/ED_4224_10488/inputs.json",
+      "fem.npz": "three_spheres/MD/fem.npz",
+      "solid.npz": "three_spheres/ED_4224_10488/solid.npz",
+      "midbond.cpp": "three_spheres/MD/midbond.cpp",
+      "cell.cpp": "moving_faces/src/point14/cell.cpp",
+      "patch.py": "moving_faces/src/patch.py",
+      "closure.py": "moving_faces/src/closure.py"
+    },
+    "gas": "cell",
+    "environment": {
+      "SAMPLE": "1",
+      "HALF_UM": "12"
+    }
+  },
+  "disk24_1311_cell_MD": {
+    "files": {
+      "fe.py": "three_spheres/ED_4224_10488/fe.py",
+      "midcontact.py": "three_spheres/MD/midcontact.py",
+      "midgeom.py": "three_spheres/MD/midgeom.py",
+      "midsolid.py": "moving_faces/src/disk24/1311/midsolid.py",
+      "gas.py": "three_spheres/ED_4224_10488/gas.py",
+      "shell.py": "three_spheres/ED_4224_10488/shell.py",
+      "local.py": "three_spheres/ED_4224_10488/local.py",
+      "seal2327.py": "three_spheres/ED_4224_10488/seal2327.py",
+      "symmetric.py": "three_spheres/ED_4224_10488/symmetric.py",
+      "mid.py": "moving_faces/src/disk24/1311/mid.py",
+      "caps.npz": "three_spheres/ED_4224_10488/caps.npz",
+      "inputs.json": "three_spheres/ED_4224_10488/inputs.json",
+      "fem.npz": "three_spheres/MD/fem.npz",
+      "solid.npz": "three_spheres/ED_4224_10488/solid.npz",
+      "midbond.cpp": "three_spheres/MD/midbond.cpp",
+      "cell.cpp": "moving_faces/src/point14/cell.cpp",
+      "patch.py": "moving_faces/src/patch.py",
+      "closure.py": "moving_faces/src/closure.py"
+    },
+    "gas": "cell",
+    "environment": {
+      "SAMPLE": "0",
+      "HALF_UM": "12"
+    }
+  },
+  "point14_10488_cell_MS": {
+    "files": {
+      "fe.py": "three_spheres/ED_4224_10488/fe.py",
+      "midcontact.py": "three_spheres/MD/midcontact.py",
+      "midgeom.py": "three_spheres/MD/midgeom.py",
+      "midsolid.py": "three_spheres/MD/midsolid.py",
+      "gas.py": "three_spheres/ED_4224_10488/gas.py",
+      "shell.py": "three_spheres/ED_4224_10488/shell.py",
+      "local.py": "three_spheres/ED_4224_10488/local.py",
+      "seal2327.py": "three_spheres/ED_4224_10488/seal2327.py",
+      "symmetric.py": "three_spheres/ED_4224_10488/symmetric.py",
+      "mid.py": "moving_faces/src/point14/10488/mid.py",
+      "caps.npz": "three_spheres/ED_4224_10488/caps.npz",
+      "inputs.json": "three_spheres/ED_4224_10488/inputs.json",
+      "fem.npz": "three_spheres/ED_4224_10488/fem.npz",
+      "solid.npz": "three_spheres/ED_4224_10488/solid.npz",
+      "midbond.cpp": "three_spheres/MD/midbond.cpp",
+      "cell.cpp": "moving_faces/src/point14/cell.cpp",
+      "wave.cpp": "moving_faces/src/point14/wave.cpp"
+    },
+    "gas": "cell",
+    "environment": {
+      "SAMPLE": "1",
+      "HALF_UM": "7"
+    }
+  },
+  "point14_10488_cell_MD": {
+    "files": {
+      "fe.py": "three_spheres/ED_4224_10488/fe.py",
+      "gas.py": "three_spheres/ED_4224_10488/gas.py",
+      "local.py": "three_spheres/ED_4224_10488/local.py",
+      "seal2327.py": "three_spheres/ED_4224_10488/seal2327.py",
+      "shell.py": "three_spheres/ED_4224_10488/shell.py",
+      "symmetric.py": "three_spheres/ED_4224_10488/symmetric.py",
+      "fem.npz": "three_spheres/ED_4224_10488/fem.npz",
+      "caps.npz": "three_spheres/ED_4224_10488/caps.npz",
+      "solid.npz": "three_spheres/ED_4224_10488/solid.npz",
+      "cell.cpp": "three_spheres/ED_4224_10488/cell.cpp",
+      "wave.cpp": "three_spheres/ED_4224_10488/wave.cpp",
+      "mid.py": "three_spheres/MD_refined/mid.py",
+      "midgeom.py": "three_spheres/MD/midgeom.py",
+      "midcontact.py": "three_spheres/MD/midcontact.py",
+      "midsolid.py": "three_spheres/MD/midsolid.py",
+      "midbond.cpp": "three_spheres/MD/midbond.cpp",
+      "inputs.json": "three_spheres/ED_4224_10488/inputs.json"
+    },
+    "gas": "cell",
+    "environment": {
+      "SAMPLE": "0",
+      "HALF_UM": "7"
+    }
+  },
+  "point14_10488_wave_MS": {
+    "files": {
+      "fe.py": "three_spheres/ED_4224_10488/fe.py",
+      "midcontact.py": "three_spheres/MD/midcontact.py",
+      "midgeom.py": "three_spheres/MD/midgeom.py",
+      "midsolid.py": "three_spheres/MD/midsolid.py",
+      "gas.py": "three_spheres/ED_4224_10488/gas.py",
+      "shell.py": "three_spheres/ED_4224_10488/shell.py",
+      "local.py": "three_spheres/ED_4224_10488/local.py",
+      "seal2327.py": "three_spheres/ED_4224_10488/seal2327.py",
+      "symmetric.py": "three_spheres/ED_4224_10488/symmetric.py",
+      "mid.py": "moving_faces/src/point14/10488/mid.py",
+      "caps.npz": "three_spheres/ED_4224_10488/caps.npz",
+      "inputs.json": "three_spheres/ED_4224_10488/inputs.json",
+      "fem.npz": "three_spheres/ED_4224_10488/fem.npz",
+      "solid.npz": "three_spheres/ED_4224_10488/solid.npz",
+      "midbond.cpp": "three_spheres/MD/midbond.cpp",
+      "cell.cpp": "moving_faces/src/point14/cell.cpp",
+      "wave.cpp": "moving_faces/src/point14/wave.cpp"
+    },
+    "gas": "wave",
+    "environment": {
+      "SAMPLE": "1",
+      "HALF_UM": "7"
+    }
+  },
+  "point14_10488_wave_MD": {
+    "files": {
+      "fe.py": "three_spheres/ED_4224_10488/fe.py",
+      "gas.py": "three_spheres/ED_4224_10488/gas.py",
+      "local.py": "three_spheres/ED_4224_10488/local.py",
+      "seal2327.py": "three_spheres/ED_4224_10488/seal2327.py",
+      "shell.py": "three_spheres/ED_4224_10488/shell.py",
+      "symmetric.py": "three_spheres/ED_4224_10488/symmetric.py",
+      "fem.npz": "three_spheres/ED_4224_10488/fem.npz",
+      "caps.npz": "three_spheres/ED_4224_10488/caps.npz",
+      "solid.npz": "three_spheres/ED_4224_10488/solid.npz",
+      "cell.cpp": "three_spheres/ED_4224_10488/cell.cpp",
+      "wave.cpp": "three_spheres/ED_4224_10488/wave.cpp",
+      "mid.py": "three_spheres/MD_refined/mid.py",
+      "midgeom.py": "three_spheres/MD/midgeom.py",
+      "midcontact.py": "three_spheres/MD/midcontact.py",
+      "midsolid.py": "three_spheres/MD/midsolid.py",
+      "midbond.cpp": "three_spheres/MD/midbond.cpp",
+      "inputs.json": "three_spheres/ED_4224_10488/inputs.json"
+    },
+    "gas": "wave",
+    "environment": {
+      "SAMPLE": "0",
+      "HALF_UM": "7"
+    }
+  },
+  "disk14_10488_cell_MD": {
+    "files": {
+      "fe.py": "three_spheres/ED_4224_10488/fe.py",
+      "midcontact.py": "three_spheres/MD/midcontact.py",
+      "midgeom.py": "three_spheres/MD/midgeom.py",
+      "midsolid.py": "three_spheres/MD/midsolid.py",
+      "gas.py": "three_spheres/ED_4224_10488/gas.py",
+      "shell.py": "three_spheres/ED_4224_10488/shell.py",
+      "local.py": "three_spheres/ED_4224_10488/local.py",
+      "seal2327.py": "three_spheres/ED_4224_10488/seal2327.py",
+      "symmetric.py": "three_spheres/ED_4224_10488/symmetric.py",
+      "mid.py": "moving_faces/src/disk14/10488/mid.py",
+      "caps.npz": "three_spheres/ED_4224_10488/caps.npz",
+      "inputs.json": "three_spheres/ED_4224_10488/inputs.json",
+      "fem.npz": "three_spheres/ED_4224_10488/fem.npz",
+      "solid.npz": "three_spheres/ED_4224_10488/solid.npz",
+      "midbond.cpp": "three_spheres/MD/midbond.cpp",
+      "cell.cpp": "three_spheres/ED_4224_10488/cell.cpp",
+      "patch.py": "moving_faces/src/patch.py",
+      "closure.py": "moving_faces/src/closure.py"
+    },
+    "gas": "cell",
+    "environment": {
+      "SAMPLE": "0",
+      "HALF_UM": "7"
+    }
+  },
+  "disk24_10488_cell_MS": {
+    "files": {
+      "fe.py": "three_spheres/ED_4224_10488/fe.py",
+      "midcontact.py": "three_spheres/MD/midcontact.py",
+      "midgeom.py": "three_spheres/MD/midgeom.py",
+      "midsolid.py": "moving_faces/src/disk24/1311/midsolid.py",
+      "gas.py": "three_spheres/ED_4224_10488/gas.py",
+      "shell.py": "three_spheres/ED_4224_10488/shell.py",
+      "local.py": "three_spheres/ED_4224_10488/local.py",
+      "seal2327.py": "three_spheres/ED_4224_10488/seal2327.py",
+      "symmetric.py": "three_spheres/ED_4224_10488/symmetric.py",
+      "mid.py": "moving_faces/src/disk24/10488/mid.py",
+      "caps.npz": "three_spheres/ED_4224_10488/caps.npz",
+      "inputs.json": "three_spheres/ED_4224_10488/inputs.json",
+      "fem.npz": "three_spheres/ED_4224_10488/fem.npz",
+      "solid.npz": "three_spheres/ED_4224_10488/solid.npz",
+      "midbond.cpp": "three_spheres/MD/midbond.cpp",
+      "cell.cpp": "moving_faces/src/point14/cell.cpp",
+      "patch.py": "moving_faces/src/patch.py",
+      "closure.py": "moving_faces/src/closure.py"
+    },
+    "gas": "cell",
+    "environment": {
+      "SAMPLE": "1",
+      "HALF_UM": "12"
+    }
+  },
+  "disk24_10488_cell_MD": {
+    "files": {
+      "fe.py": "three_spheres/ED_4224_10488/fe.py",
+      "midcontact.py": "three_spheres/MD/midcontact.py",
+      "midgeom.py": "three_spheres/MD/midgeom.py",
+      "midsolid.py": "moving_faces/src/disk24/1311/midsolid.py",
+      "gas.py": "three_spheres/ED_4224_10488/gas.py",
+      "shell.py": "three_spheres/ED_4224_10488/shell.py",
+      "local.py": "three_spheres/ED_4224_10488/local.py",
+      "seal2327.py": "three_spheres/ED_4224_10488/seal2327.py",
+      "symmetric.py": "three_spheres/ED_4224_10488/symmetric.py",
+      "mid.py": "moving_faces/src/disk24/10488/mid.py",
+      "caps.npz": "three_spheres/ED_4224_10488/caps.npz",
+      "inputs.json": "three_spheres/ED_4224_10488/inputs.json",
+      "fem.npz": "three_spheres/ED_4224_10488/fem.npz",
+      "solid.npz": "three_spheres/ED_4224_10488/solid.npz",
+      "midbond.cpp": "three_spheres/MD/midbond.cpp",
+      "cell.cpp": "moving_faces/src/point14/cell.cpp",
+      "patch.py": "moving_faces/src/patch.py",
+      "closure.py": "moving_faces/src/closure.py"
+    },
+    "gas": "cell",
+    "environment": {
+      "SAMPLE": "0",
+      "HALF_UM": "12"
+    }
+  }
+}

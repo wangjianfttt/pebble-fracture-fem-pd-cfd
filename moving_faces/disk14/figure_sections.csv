@@ -1,0 +1,1897 @@
+method,step,point,x_um,second_coordinate_um,value,quantity
+point,14400,2112,-237.5,-62.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2113,-237.5,-37.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2114,-237.5,-12.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2115,-237.5,12.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2116,-237.5,37.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2117,-237.5,62.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2118,-212.50000000000003,-112.50000000000001,0.0,fraction of incident bonds with both ends failed
+point,14400,2119,-212.50000000000003,-87.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2120,-212.50000000000003,-62.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2121,-212.50000000000003,-37.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2122,-212.50000000000003,-12.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2123,-212.50000000000003,12.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2124,-212.50000000000003,37.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2125,-212.50000000000003,62.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2126,-212.50000000000003,87.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2127,-212.50000000000003,112.50000000000001,0.0,fraction of incident bonds with both ends failed
+point,14400,2128,-187.5,-162.50000000000003,0.09174311926605505,fraction of incident bonds with both ends failed
+point,14400,2129,-187.5,-137.5,0.057971014492753624,fraction of incident bonds with both ends failed
+point,14400,2130,-187.5,-112.50000000000001,0.0,fraction of incident bonds with both ends failed
+point,14400,2131,-187.5,-87.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2132,-187.5,-62.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2133,-187.5,-37.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2134,-187.5,-12.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2135,-187.5,12.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2136,-187.5,37.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2137,-187.5,62.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2138,-187.5,87.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2139,-187.5,112.50000000000001,0.0,fraction of incident bonds with both ends failed
+point,14400,2140,-187.5,137.5,0.057971014492753624,fraction of incident bonds with both ends failed
+point,14400,2141,-187.5,162.50000000000003,0.09174311926605505,fraction of incident bonds with both ends failed
+point,14400,2142,-162.50000000000003,-187.5,0.21100917431192662,fraction of incident bonds with both ends failed
+point,14400,2143,-162.50000000000003,-162.50000000000003,0.24305555555555555,fraction of incident bonds with both ends failed
+point,14400,2144,-162.50000000000003,-137.5,0.1839080459770115,fraction of incident bonds with both ends failed
+point,14400,2145,-162.50000000000003,-112.50000000000001,0.09359605911330049,fraction of incident bonds with both ends failed
+point,14400,2146,-162.50000000000003,-87.5,0.013392857142857142,fraction of incident bonds with both ends failed
+point,14400,2147,-162.50000000000003,-62.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2148,-162.50000000000003,-37.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2149,-162.50000000000003,-12.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2150,-162.50000000000003,12.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2151,-162.50000000000003,37.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2152,-162.50000000000003,62.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2153,-162.50000000000003,87.5,0.013392857142857142,fraction of incident bonds with both ends failed
+point,14400,2154,-162.50000000000003,112.50000000000001,0.09852216748768473,fraction of incident bonds with both ends failed
+point,14400,2155,-162.50000000000003,137.5,0.1896551724137931,fraction of incident bonds with both ends failed
+point,14400,2156,-162.50000000000003,162.50000000000003,0.24305555555555555,fraction of incident bonds with both ends failed
+point,14400,2157,-162.50000000000003,187.5,0.21100917431192662,fraction of incident bonds with both ends failed
+point,14400,2158,-137.5,-187.5,0.36231884057971014,fraction of incident bonds with both ends failed
+point,14400,2159,-137.5,-162.50000000000003,0.25862068965517243,fraction of incident bonds with both ends failed
+point,14400,2160,-137.5,-137.5,0.22009569377990432,fraction of incident bonds with both ends failed
+point,14400,2161,-137.5,-112.50000000000001,0.15879828326180256,fraction of incident bonds with both ends failed
+point,14400,2162,-137.5,-87.5,0.09349593495934959,fraction of incident bonds with both ends failed
+point,14400,2163,-137.5,-62.5,0.06,fraction of incident bonds with both ends failed
+point,14400,2164,-137.5,-37.5,0.024,fraction of incident bonds with both ends failed
+point,14400,2165,-137.5,-12.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2166,-137.5,12.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2167,-137.5,37.5,0.024,fraction of incident bonds with both ends failed
+point,14400,2168,-137.5,62.5,0.064,fraction of incident bonds with both ends failed
+point,14400,2169,-137.5,87.5,0.09349593495934959,fraction of incident bonds with both ends failed
+point,14400,2170,-137.5,112.50000000000001,0.1630901287553648,fraction of incident bonds with both ends failed
+point,14400,2171,-137.5,137.5,0.22009569377990432,fraction of incident bonds with both ends failed
+point,14400,2172,-137.5,162.50000000000003,0.25862068965517243,fraction of incident bonds with both ends failed
+point,14400,2173,-137.5,187.5,0.36231884057971014,fraction of incident bonds with both ends failed
+point,14400,2174,-112.50000000000001,-212.50000000000003,0.696,fraction of incident bonds with both ends failed
+point,14400,2175,-112.50000000000001,-187.5,0.41566265060240964,fraction of incident bonds with both ends failed
+point,14400,2176,-112.50000000000001,-162.50000000000003,0.3842364532019704,fraction of incident bonds with both ends failed
+point,14400,2177,-112.50000000000001,-137.5,0.3090128755364807,fraction of incident bonds with both ends failed
+point,14400,2178,-112.50000000000001,-112.50000000000001,0.24596774193548387,fraction of incident bonds with both ends failed
+point,14400,2179,-112.50000000000001,-87.5,0.176,fraction of incident bonds with both ends failed
+point,14400,2180,-112.50000000000001,-62.5,0.156,fraction of incident bonds with both ends failed
+point,14400,2181,-112.50000000000001,-37.5,0.112,fraction of incident bonds with both ends failed
+point,14400,2182,-112.50000000000001,-12.5,0.064,fraction of incident bonds with both ends failed
+point,14400,2183,-112.50000000000001,12.5,0.064,fraction of incident bonds with both ends failed
+point,14400,2184,-112.50000000000001,37.5,0.116,fraction of incident bonds with both ends failed
+point,14400,2185,-112.50000000000001,62.5,0.16,fraction of incident bonds with both ends failed
+point,14400,2186,-112.50000000000001,87.5,0.176,fraction of incident bonds with both ends failed
+point,14400,2187,-112.50000000000001,112.50000000000001,0.24596774193548387,fraction of incident bonds with both ends failed
+point,14400,2188,-112.50000000000001,137.5,0.3090128755364807,fraction of incident bonds with both ends failed
+point,14400,2189,-112.50000000000001,162.50000000000003,0.37438423645320196,fraction of incident bonds with both ends failed
+point,14400,2190,-112.50000000000001,187.5,0.42771084337349397,fraction of incident bonds with both ends failed
+point,14400,2191,-112.50000000000001,212.50000000000003,0.68,fraction of incident bonds with both ends failed
+point,14400,2192,-87.5,-212.50000000000003,0.5958904109589042,fraction of incident bonds with both ends failed
+point,14400,2193,-87.5,-187.5,0.44680851063829785,fraction of incident bonds with both ends failed
+point,14400,2194,-87.5,-162.50000000000003,0.4375,fraction of incident bonds with both ends failed
+point,14400,2195,-87.5,-137.5,0.3699186991869919,fraction of incident bonds with both ends failed
+point,14400,2196,-87.5,-112.50000000000001,0.32,fraction of incident bonds with both ends failed
+point,14400,2197,-87.5,-87.5,0.268,fraction of incident bonds with both ends failed
+point,14400,2198,-87.5,-62.5,0.216,fraction of incident bonds with both ends failed
+point,14400,2199,-87.5,-37.5,0.212,fraction of incident bonds with both ends failed
+point,14400,2200,-87.5,-12.5,0.172,fraction of incident bonds with both ends failed
+point,14400,2201,-87.5,12.5,0.168,fraction of incident bonds with both ends failed
+point,14400,2202,-87.5,37.5,0.216,fraction of incident bonds with both ends failed
+point,14400,2203,-87.5,62.5,0.216,fraction of incident bonds with both ends failed
+point,14400,2204,-87.5,87.5,0.268,fraction of incident bonds with both ends failed
+point,14400,2205,-87.5,112.50000000000001,0.32,fraction of incident bonds with both ends failed
+point,14400,2206,-87.5,137.5,0.35772357723577236,fraction of incident bonds with both ends failed
+point,14400,2207,-87.5,162.50000000000003,0.4375,fraction of incident bonds with both ends failed
+point,14400,2208,-87.5,187.5,0.44680851063829785,fraction of incident bonds with both ends failed
+point,14400,2209,-87.5,212.50000000000003,0.6027397260273972,fraction of incident bonds with both ends failed
+point,14400,2210,-62.5,-237.5,0.017094017094017096,fraction of incident bonds with both ends failed
+point,14400,2211,-62.5,-212.50000000000003,0.49382716049382713,fraction of incident bonds with both ends failed
+point,14400,2212,-62.5,-187.5,0.46568627450980393,fraction of incident bonds with both ends failed
+point,14400,2213,-62.5,-162.50000000000003,0.4957983193277311,fraction of incident bonds with both ends failed
+point,14400,2214,-62.5,-137.5,0.416,fraction of incident bonds with both ends failed
+point,14400,2215,-62.5,-112.50000000000001,0.364,fraction of incident bonds with both ends failed
+point,14400,2216,-62.5,-87.5,0.368,fraction of incident bonds with both ends failed
+point,14400,2217,-62.5,-62.5,0.312,fraction of incident bonds with both ends failed
+point,14400,2218,-62.5,-37.5,0.284,fraction of incident bonds with both ends failed
+point,14400,2219,-62.5,-12.5,0.264,fraction of incident bonds with both ends failed
+point,14400,2220,-62.5,12.5,0.26,fraction of incident bonds with both ends failed
+point,14400,2221,-62.5,37.5,0.284,fraction of incident bonds with both ends failed
+point,14400,2222,-62.5,62.5,0.312,fraction of incident bonds with both ends failed
+point,14400,2223,-62.5,87.5,0.368,fraction of incident bonds with both ends failed
+point,14400,2224,-62.5,112.50000000000001,0.368,fraction of incident bonds with both ends failed
+point,14400,2225,-62.5,137.5,0.412,fraction of incident bonds with both ends failed
+point,14400,2226,-62.5,162.50000000000003,0.5,fraction of incident bonds with both ends failed
+point,14400,2227,-62.5,187.5,0.47058823529411764,fraction of incident bonds with both ends failed
+point,14400,2228,-62.5,212.50000000000003,0.49382716049382713,fraction of incident bonds with both ends failed
+point,14400,2229,-62.5,237.5,0.008547008547008548,fraction of incident bonds with both ends failed
+point,14400,2230,-37.5,-237.5,0.015503875968992248,fraction of incident bonds with both ends failed
+point,14400,2231,-37.5,-212.50000000000003,0.4827586206896552,fraction of incident bonds with both ends failed
+point,14400,2232,-37.5,-187.5,0.5092592592592593,fraction of incident bonds with both ends failed
+point,14400,2233,-37.5,-162.50000000000003,0.5284552845528455,fraction of incident bonds with both ends failed
+point,14400,2234,-37.5,-137.5,0.468,fraction of incident bonds with both ends failed
+point,14400,2235,-37.5,-112.50000000000001,0.448,fraction of incident bonds with both ends failed
+point,14400,2236,-37.5,-87.5,0.444,fraction of incident bonds with both ends failed
+point,14400,2237,-37.5,-62.5,0.384,fraction of incident bonds with both ends failed
+point,14400,2238,-37.5,-37.5,0.376,fraction of incident bonds with both ends failed
+point,14400,2239,-37.5,-12.5,0.352,fraction of incident bonds with both ends failed
+point,14400,2240,-37.5,12.5,0.352,fraction of incident bonds with both ends failed
+point,14400,2241,-37.5,37.5,0.372,fraction of incident bonds with both ends failed
+point,14400,2242,-37.5,62.5,0.388,fraction of incident bonds with both ends failed
+point,14400,2243,-37.5,87.5,0.452,fraction of incident bonds with both ends failed
+point,14400,2244,-37.5,112.50000000000001,0.444,fraction of incident bonds with both ends failed
+point,14400,2245,-37.5,137.5,0.468,fraction of incident bonds with both ends failed
+point,14400,2246,-37.5,162.50000000000003,0.532520325203252,fraction of incident bonds with both ends failed
+point,14400,2247,-37.5,187.5,0.5092592592592593,fraction of incident bonds with both ends failed
+point,14400,2248,-37.5,212.50000000000003,0.4942528735632184,fraction of incident bonds with both ends failed
+point,14400,2249,-37.5,237.5,0.015503875968992248,fraction of incident bonds with both ends failed
+point,14400,2250,-12.5,-237.5,0.007462686567164179,fraction of incident bonds with both ends failed
+point,14400,2251,-12.5,-212.50000000000003,0.40782122905027934,fraction of incident bonds with both ends failed
+point,14400,2252,-12.5,-187.5,0.4954954954954955,fraction of incident bonds with both ends failed
+point,14400,2253,-12.5,-162.50000000000003,0.488,fraction of incident bonds with both ends failed
+point,14400,2254,-12.5,-137.5,0.532,fraction of incident bonds with both ends failed
+point,14400,2255,-12.5,-112.50000000000001,0.508,fraction of incident bonds with both ends failed
+point,14400,2256,-12.5,-87.5,0.536,fraction of incident bonds with both ends failed
+point,14400,2257,-12.5,-62.5,0.432,fraction of incident bonds with both ends failed
+point,14400,2258,-12.5,-37.5,0.412,fraction of incident bonds with both ends failed
+point,14400,2259,-12.5,-12.5,0.428,fraction of incident bonds with both ends failed
+point,14400,2260,-12.5,12.5,0.424,fraction of incident bonds with both ends failed
+point,14400,2261,-12.5,37.5,0.408,fraction of incident bonds with both ends failed
+point,14400,2262,-12.5,62.5,0.436,fraction of incident bonds with both ends failed
+point,14400,2263,-12.5,87.5,0.54,fraction of incident bonds with both ends failed
+point,14400,2264,-12.5,112.50000000000001,0.508,fraction of incident bonds with both ends failed
+point,14400,2265,-12.5,137.5,0.528,fraction of incident bonds with both ends failed
+point,14400,2266,-12.5,162.50000000000003,0.488,fraction of incident bonds with both ends failed
+point,14400,2267,-12.5,187.5,0.4954954954954955,fraction of incident bonds with both ends failed
+point,14400,2268,-12.5,212.50000000000003,0.40782122905027934,fraction of incident bonds with both ends failed
+point,14400,2269,-12.5,237.5,0.007462686567164179,fraction of incident bonds with both ends failed
+point,14400,2270,12.5,-237.5,0.007462686567164179,fraction of incident bonds with both ends failed
+point,14400,2271,12.5,-212.50000000000003,0.41899441340782123,fraction of incident bonds with both ends failed
+point,14400,2272,12.5,-187.5,0.5,fraction of incident bonds with both ends failed
+point,14400,2273,12.5,-162.50000000000003,0.488,fraction of incident bonds with both ends failed
+point,14400,2274,12.5,-137.5,0.492,fraction of incident bonds with both ends failed
+point,14400,2275,12.5,-112.50000000000001,0.496,fraction of incident bonds with both ends failed
+point,14400,2276,12.5,-87.5,0.52,fraction of incident bonds with both ends failed
+point,14400,2277,12.5,-62.5,0.444,fraction of incident bonds with both ends failed
+point,14400,2278,12.5,-37.5,0.424,fraction of incident bonds with both ends failed
+point,14400,2279,12.5,-12.5,0.412,fraction of incident bonds with both ends failed
+point,14400,2280,12.5,12.5,0.412,fraction of incident bonds with both ends failed
+point,14400,2281,12.5,37.5,0.416,fraction of incident bonds with both ends failed
+point,14400,2282,12.5,62.5,0.44,fraction of incident bonds with both ends failed
+point,14400,2283,12.5,87.5,0.52,fraction of incident bonds with both ends failed
+point,14400,2284,12.5,112.50000000000001,0.496,fraction of incident bonds with both ends failed
+point,14400,2285,12.5,137.5,0.496,fraction of incident bonds with both ends failed
+point,14400,2286,12.5,162.50000000000003,0.488,fraction of incident bonds with both ends failed
+point,14400,2287,12.5,187.5,0.5,fraction of incident bonds with both ends failed
+point,14400,2288,12.5,212.50000000000003,0.4245810055865922,fraction of incident bonds with both ends failed
+point,14400,2289,12.5,237.5,0.007462686567164179,fraction of incident bonds with both ends failed
+point,14400,2290,37.5,-237.5,0.007751937984496124,fraction of incident bonds with both ends failed
+point,14400,2291,37.5,-212.50000000000003,0.4540229885057471,fraction of incident bonds with both ends failed
+point,14400,2292,37.5,-187.5,0.5046296296296297,fraction of incident bonds with both ends failed
+point,14400,2293,37.5,-162.50000000000003,0.532520325203252,fraction of incident bonds with both ends failed
+point,14400,2294,37.5,-137.5,0.408,fraction of incident bonds with both ends failed
+point,14400,2295,37.5,-112.50000000000001,0.392,fraction of incident bonds with both ends failed
+point,14400,2296,37.5,-87.5,0.396,fraction of incident bonds with both ends failed
+point,14400,2297,37.5,-62.5,0.36,fraction of incident bonds with both ends failed
+point,14400,2298,37.5,-37.5,0.34,fraction of incident bonds with both ends failed
+point,14400,2299,37.5,-12.5,0.34,fraction of incident bonds with both ends failed
+point,14400,2300,37.5,12.5,0.336,fraction of incident bonds with both ends failed
+point,14400,2301,37.5,37.5,0.34,fraction of incident bonds with both ends failed
+point,14400,2302,37.5,62.5,0.36,fraction of incident bonds with both ends failed
+point,14400,2303,37.5,87.5,0.396,fraction of incident bonds with both ends failed
+point,14400,2304,37.5,112.50000000000001,0.388,fraction of incident bonds with both ends failed
+point,14400,2305,37.5,137.5,0.408,fraction of incident bonds with both ends failed
+point,14400,2306,37.5,162.50000000000003,0.532520325203252,fraction of incident bonds with both ends failed
+point,14400,2307,37.5,187.5,0.5046296296296297,fraction of incident bonds with both ends failed
+point,14400,2308,37.5,212.50000000000003,0.4482758620689655,fraction of incident bonds with both ends failed
+point,14400,2309,37.5,237.5,0.007751937984496124,fraction of incident bonds with both ends failed
+point,14400,2310,62.5,-237.5,0.008547008547008548,fraction of incident bonds with both ends failed
+point,14400,2311,62.5,-212.50000000000003,0.4444444444444444,fraction of incident bonds with both ends failed
+point,14400,2312,62.5,-187.5,0.44607843137254904,fraction of incident bonds with both ends failed
+point,14400,2313,62.5,-162.50000000000003,0.453781512605042,fraction of incident bonds with both ends failed
+point,14400,2314,62.5,-137.5,0.32,fraction of incident bonds with both ends failed
+point,14400,2315,62.5,-112.50000000000001,0.328,fraction of incident bonds with both ends failed
+point,14400,2316,62.5,-87.5,0.296,fraction of incident bonds with both ends failed
+point,14400,2317,62.5,-62.5,0.26,fraction of incident bonds with both ends failed
+point,14400,2318,62.5,-37.5,0.252,fraction of incident bonds with both ends failed
+point,14400,2319,62.5,-12.5,0.252,fraction of incident bonds with both ends failed
+point,14400,2320,62.5,12.5,0.252,fraction of incident bonds with both ends failed
+point,14400,2321,62.5,37.5,0.268,fraction of incident bonds with both ends failed
+point,14400,2322,62.5,62.5,0.268,fraction of incident bonds with both ends failed
+point,14400,2323,62.5,87.5,0.292,fraction of incident bonds with both ends failed
+point,14400,2324,62.5,112.50000000000001,0.328,fraction of incident bonds with both ends failed
+point,14400,2325,62.5,137.5,0.32,fraction of incident bonds with both ends failed
+point,14400,2326,62.5,162.50000000000003,0.453781512605042,fraction of incident bonds with both ends failed
+point,14400,2327,62.5,187.5,0.45098039215686275,fraction of incident bonds with both ends failed
+point,14400,2328,62.5,212.50000000000003,0.4444444444444444,fraction of incident bonds with both ends failed
+point,14400,2329,62.5,237.5,0.008547008547008548,fraction of incident bonds with both ends failed
+point,14400,2330,87.5,-212.50000000000003,0.547945205479452,fraction of incident bonds with both ends failed
+point,14400,2331,87.5,-187.5,0.42021276595744683,fraction of incident bonds with both ends failed
+point,14400,2332,87.5,-162.50000000000003,0.39285714285714285,fraction of incident bonds with both ends failed
+point,14400,2333,87.5,-137.5,0.25609756097560976,fraction of incident bonds with both ends failed
+point,14400,2334,87.5,-112.50000000000001,0.22,fraction of incident bonds with both ends failed
+point,14400,2335,87.5,-87.5,0.188,fraction of incident bonds with both ends failed
+point,14400,2336,87.5,-62.5,0.18,fraction of incident bonds with both ends failed
+point,14400,2337,87.5,-37.5,0.168,fraction of incident bonds with both ends failed
+point,14400,2338,87.5,-12.5,0.132,fraction of incident bonds with both ends failed
+point,14400,2339,87.5,12.5,0.132,fraction of incident bonds with both ends failed
+point,14400,2340,87.5,37.5,0.168,fraction of incident bonds with both ends failed
+point,14400,2341,87.5,62.5,0.18,fraction of incident bonds with both ends failed
+point,14400,2342,87.5,87.5,0.188,fraction of incident bonds with both ends failed
+point,14400,2343,87.5,112.50000000000001,0.22,fraction of incident bonds with both ends failed
+point,14400,2344,87.5,137.5,0.25609756097560976,fraction of incident bonds with both ends failed
+point,14400,2345,87.5,162.50000000000003,0.38839285714285715,fraction of incident bonds with both ends failed
+point,14400,2346,87.5,187.5,0.4095744680851064,fraction of incident bonds with both ends failed
+point,14400,2347,87.5,212.50000000000003,0.541095890410959,fraction of incident bonds with both ends failed
+point,14400,2348,112.50000000000001,-212.50000000000003,0.416,fraction of incident bonds with both ends failed
+point,14400,2349,112.50000000000001,-187.5,0.2710843373493976,fraction of incident bonds with both ends failed
+point,14400,2350,112.50000000000001,-162.50000000000003,0.20689655172413793,fraction of incident bonds with both ends failed
+point,14400,2351,112.50000000000001,-137.5,0.12446351931330472,fraction of incident bonds with both ends failed
+point,14400,2352,112.50000000000001,-112.50000000000001,0.10483870967741936,fraction of incident bonds with both ends failed
+point,14400,2353,112.50000000000001,-87.5,0.08,fraction of incident bonds with both ends failed
+point,14400,2354,112.50000000000001,-62.5,0.088,fraction of incident bonds with both ends failed
+point,14400,2355,112.50000000000001,-37.5,0.068,fraction of incident bonds with both ends failed
+point,14400,2356,112.50000000000001,-12.5,0.044,fraction of incident bonds with both ends failed
+point,14400,2357,112.50000000000001,12.5,0.044,fraction of incident bonds with both ends failed
+point,14400,2358,112.50000000000001,37.5,0.076,fraction of incident bonds with both ends failed
+point,14400,2359,112.50000000000001,62.5,0.088,fraction of incident bonds with both ends failed
+point,14400,2360,112.50000000000001,87.5,0.08,fraction of incident bonds with both ends failed
+point,14400,2361,112.50000000000001,112.50000000000001,0.11693548387096774,fraction of incident bonds with both ends failed
+point,14400,2362,112.50000000000001,137.5,0.12875536480686695,fraction of incident bonds with both ends failed
+point,14400,2363,112.50000000000001,162.50000000000003,0.20689655172413793,fraction of incident bonds with both ends failed
+point,14400,2364,112.50000000000001,187.5,0.30120481927710846,fraction of incident bonds with both ends failed
+point,14400,2365,112.50000000000001,212.50000000000003,0.424,fraction of incident bonds with both ends failed
+point,14400,2366,137.5,-187.5,0.18840579710144928,fraction of incident bonds with both ends failed
+point,14400,2367,137.5,-162.50000000000003,0.09770114942528736,fraction of incident bonds with both ends failed
+point,14400,2368,137.5,-137.5,0.0430622009569378,fraction of incident bonds with both ends failed
+point,14400,2369,137.5,-112.50000000000001,0.008583690987124463,fraction of incident bonds with both ends failed
+point,14400,2370,137.5,-87.5,0.0040650406504065045,fraction of incident bonds with both ends failed
+point,14400,2371,137.5,-62.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2372,137.5,-37.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2373,137.5,-12.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2374,137.5,12.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2375,137.5,37.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2376,137.5,62.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2377,137.5,87.5,0.008130081300813009,fraction of incident bonds with both ends failed
+point,14400,2378,137.5,112.50000000000001,0.008583690987124463,fraction of incident bonds with both ends failed
+point,14400,2379,137.5,137.5,0.04784688995215311,fraction of incident bonds with both ends failed
+point,14400,2380,137.5,162.50000000000003,0.10344827586206896,fraction of incident bonds with both ends failed
+point,14400,2381,137.5,187.5,0.1956521739130435,fraction of incident bonds with both ends failed
+point,14400,2382,162.50000000000003,-187.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2383,162.50000000000003,-162.50000000000003,0.0,fraction of incident bonds with both ends failed
+point,14400,2384,162.50000000000003,-137.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2385,162.50000000000003,-112.50000000000001,0.0,fraction of incident bonds with both ends failed
+point,14400,2386,162.50000000000003,-87.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2387,162.50000000000003,-62.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2388,162.50000000000003,-37.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2389,162.50000000000003,-12.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2390,162.50000000000003,12.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2391,162.50000000000003,37.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2392,162.50000000000003,62.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2393,162.50000000000003,87.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2394,162.50000000000003,112.50000000000001,0.0,fraction of incident bonds with both ends failed
+point,14400,2395,162.50000000000003,137.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2396,162.50000000000003,162.50000000000003,0.0,fraction of incident bonds with both ends failed
+point,14400,2397,162.50000000000003,187.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2398,187.5,-162.50000000000003,0.0,fraction of incident bonds with both ends failed
+point,14400,2399,187.5,-137.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2400,187.5,-112.50000000000001,0.0,fraction of incident bonds with both ends failed
+point,14400,2401,187.5,-87.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2402,187.5,-62.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2403,187.5,-37.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2404,187.5,-12.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2405,187.5,12.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2406,187.5,37.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2407,187.5,62.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2408,187.5,87.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2409,187.5,112.50000000000001,0.0,fraction of incident bonds with both ends failed
+point,14400,2410,187.5,137.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2411,187.5,162.50000000000003,0.0,fraction of incident bonds with both ends failed
+point,14400,2412,212.50000000000003,-112.50000000000001,0.0,fraction of incident bonds with both ends failed
+point,14400,2413,212.50000000000003,-87.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2414,212.50000000000003,-62.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2415,212.50000000000003,-37.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2416,212.50000000000003,-12.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2417,212.50000000000003,12.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2418,212.50000000000003,37.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2419,212.50000000000003,62.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2420,212.50000000000003,87.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2421,212.50000000000003,112.50000000000001,0.0,fraction of incident bonds with both ends failed
+point,14400,2422,237.5,-62.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2423,237.5,-37.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2424,237.5,-12.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2425,237.5,12.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2426,237.5,37.5,0.0,fraction of incident bonds with both ends failed
+point,14400,2427,237.5,62.5,0.0,fraction of incident bonds with both ends failed
+point,19200,2112,-237.5,-62.5,0.6324786324786325,fraction of incident bonds with both ends failed
+point,19200,2113,-237.5,-37.5,0.5348837209302325,fraction of incident bonds with both ends failed
+point,19200,2114,-237.5,-12.5,0.44776119402985076,fraction of incident bonds with both ends failed
+point,19200,2115,-237.5,12.5,0.43283582089552236,fraction of incident bonds with both ends failed
+point,19200,2116,-237.5,37.5,0.5426356589147286,fraction of incident bonds with both ends failed
+point,19200,2117,-237.5,62.5,0.6239316239316239,fraction of incident bonds with both ends failed
+point,19200,2118,-212.50000000000003,-112.50000000000001,0.928,fraction of incident bonds with both ends failed
+point,19200,2119,-212.50000000000003,-87.5,0.815068493150685,fraction of incident bonds with both ends failed
+point,19200,2120,-212.50000000000003,-62.5,0.7283950617283951,fraction of incident bonds with both ends failed
+point,19200,2121,-212.50000000000003,-37.5,0.6666666666666666,fraction of incident bonds with both ends failed
+point,19200,2122,-212.50000000000003,-12.5,0.6033519553072626,fraction of incident bonds with both ends failed
+point,19200,2123,-212.50000000000003,12.5,0.5921787709497207,fraction of incident bonds with both ends failed
+point,19200,2124,-212.50000000000003,37.5,0.6609195402298851,fraction of incident bonds with both ends failed
+point,19200,2125,-212.50000000000003,62.5,0.7407407407407407,fraction of incident bonds with both ends failed
+point,19200,2126,-212.50000000000003,87.5,0.8287671232876712,fraction of incident bonds with both ends failed
+point,19200,2127,-212.50000000000003,112.50000000000001,0.92,fraction of incident bonds with both ends failed
+point,19200,2128,-187.5,-162.50000000000003,0.7798165137614679,fraction of incident bonds with both ends failed
+point,19200,2129,-187.5,-137.5,0.7971014492753623,fraction of incident bonds with both ends failed
+point,19200,2130,-187.5,-112.50000000000001,0.8674698795180723,fraction of incident bonds with both ends failed
+point,19200,2131,-187.5,-87.5,0.9787234042553191,fraction of incident bonds with both ends failed
+point,19200,2132,-187.5,-62.5,0.803921568627451,fraction of incident bonds with both ends failed
+point,19200,2133,-187.5,-37.5,0.7222222222222222,fraction of incident bonds with both ends failed
+point,19200,2134,-187.5,-12.5,0.6801801801801802,fraction of incident bonds with both ends failed
+point,19200,2135,-187.5,12.5,0.6621621621621622,fraction of incident bonds with both ends failed
+point,19200,2136,-187.5,37.5,0.7129629629629629,fraction of incident bonds with both ends failed
+point,19200,2137,-187.5,62.5,0.8088235294117647,fraction of incident bonds with both ends failed
+point,19200,2138,-187.5,87.5,0.9627659574468085,fraction of incident bonds with both ends failed
+point,19200,2139,-187.5,112.50000000000001,0.8734939759036144,fraction of incident bonds with both ends failed
+point,19200,2140,-187.5,137.5,0.8115942028985508,fraction of incident bonds with both ends failed
+point,19200,2141,-187.5,162.50000000000003,0.7339449541284404,fraction of incident bonds with both ends failed
+point,19200,2142,-162.50000000000003,-187.5,0.5045871559633027,fraction of incident bonds with both ends failed
+point,19200,2143,-162.50000000000003,-162.50000000000003,0.6180555555555556,fraction of incident bonds with both ends failed
+point,19200,2144,-162.50000000000003,-137.5,0.7413793103448276,fraction of incident bonds with both ends failed
+point,19200,2145,-162.50000000000003,-112.50000000000001,0.812807881773399,fraction of incident bonds with both ends failed
+point,19200,2146,-162.50000000000003,-87.5,0.9285714285714286,fraction of incident bonds with both ends failed
+point,19200,2147,-162.50000000000003,-62.5,0.8781512605042017,fraction of incident bonds with both ends failed
+point,19200,2148,-162.50000000000003,-37.5,0.8048780487804879,fraction of incident bonds with both ends failed
+point,19200,2149,-162.50000000000003,-12.5,0.756,fraction of incident bonds with both ends failed
+point,19200,2150,-162.50000000000003,12.5,0.752,fraction of incident bonds with both ends failed
+point,19200,2151,-162.50000000000003,37.5,0.7804878048780488,fraction of incident bonds with both ends failed
+point,19200,2152,-162.50000000000003,62.5,0.865546218487395,fraction of incident bonds with both ends failed
+point,19200,2153,-162.50000000000003,87.5,0.9285714285714286,fraction of incident bonds with both ends failed
+point,19200,2154,-162.50000000000003,112.50000000000001,0.8029556650246306,fraction of incident bonds with both ends failed
+point,19200,2155,-162.50000000000003,137.5,0.7413793103448276,fraction of incident bonds with both ends failed
+point,19200,2156,-162.50000000000003,162.50000000000003,0.5972222222222222,fraction of incident bonds with both ends failed
+point,19200,2157,-162.50000000000003,187.5,0.4954128440366973,fraction of incident bonds with both ends failed
+point,19200,2158,-137.5,-187.5,0.6739130434782609,fraction of incident bonds with both ends failed
+point,19200,2159,-137.5,-162.50000000000003,0.7068965517241379,fraction of incident bonds with both ends failed
+point,19200,2160,-137.5,-137.5,0.7751196172248804,fraction of incident bonds with both ends failed
+point,19200,2161,-137.5,-112.50000000000001,0.8412017167381974,fraction of incident bonds with both ends failed
+point,19200,2162,-137.5,-87.5,0.8495934959349594,fraction of incident bonds with both ends failed
+point,19200,2163,-137.5,-62.5,0.892,fraction of incident bonds with both ends failed
+point,19200,2164,-137.5,-37.5,0.824,fraction of incident bonds with both ends failed
+point,19200,2165,-137.5,-12.5,0.796,fraction of incident bonds with both ends failed
+point,19200,2166,-137.5,12.5,0.792,fraction of incident bonds with both ends failed
+point,19200,2167,-137.5,37.5,0.824,fraction of incident bonds with both ends failed
+point,19200,2168,-137.5,62.5,0.888,fraction of incident bonds with both ends failed
+point,19200,2169,-137.5,87.5,0.8617886178861789,fraction of incident bonds with both ends failed
+point,19200,2170,-137.5,112.50000000000001,0.8369098712446352,fraction of incident bonds with both ends failed
+point,19200,2171,-137.5,137.5,0.784688995215311,fraction of incident bonds with both ends failed
+point,19200,2172,-137.5,162.50000000000003,0.7068965517241379,fraction of incident bonds with both ends failed
+point,19200,2173,-137.5,187.5,0.6739130434782609,fraction of incident bonds with both ends failed
+point,19200,2174,-112.50000000000001,-212.50000000000003,1.0,fraction of incident bonds with both ends failed
+point,19200,2175,-112.50000000000001,-187.5,0.9216867469879518,fraction of incident bonds with both ends failed
+point,19200,2176,-112.50000000000001,-162.50000000000003,0.9014778325123153,fraction of incident bonds with both ends failed
+point,19200,2177,-112.50000000000001,-137.5,0.871244635193133,fraction of incident bonds with both ends failed
+point,19200,2178,-112.50000000000001,-112.50000000000001,0.8629032258064516,fraction of incident bonds with both ends failed
+point,19200,2179,-112.50000000000001,-87.5,0.872,fraction of incident bonds with both ends failed
+point,19200,2180,-112.50000000000001,-62.5,0.888,fraction of incident bonds with both ends failed
+point,19200,2181,-112.50000000000001,-37.5,0.888,fraction of incident bonds with both ends failed
+point,19200,2182,-112.50000000000001,-12.5,0.86,fraction of incident bonds with both ends failed
+point,19200,2183,-112.50000000000001,12.5,0.86,fraction of incident bonds with both ends failed
+point,19200,2184,-112.50000000000001,37.5,0.892,fraction of incident bonds with both ends failed
+point,19200,2185,-112.50000000000001,62.5,0.888,fraction of incident bonds with both ends failed
+point,19200,2186,-112.50000000000001,87.5,0.872,fraction of incident bonds with both ends failed
+point,19200,2187,-112.50000000000001,112.50000000000001,0.8588709677419355,fraction of incident bonds with both ends failed
+point,19200,2188,-112.50000000000001,137.5,0.8755364806866953,fraction of incident bonds with both ends failed
+point,19200,2189,-112.50000000000001,162.50000000000003,0.9014778325123153,fraction of incident bonds with both ends failed
+point,19200,2190,-112.50000000000001,187.5,0.9156626506024096,fraction of incident bonds with both ends failed
+point,19200,2191,-112.50000000000001,212.50000000000003,0.992,fraction of incident bonds with both ends failed
+point,19200,2192,-87.5,-212.50000000000003,0.958904109589041,fraction of incident bonds with both ends failed
+point,19200,2193,-87.5,-187.5,0.9202127659574468,fraction of incident bonds with both ends failed
+point,19200,2194,-87.5,-162.50000000000003,0.8839285714285714,fraction of incident bonds with both ends failed
+point,19200,2195,-87.5,-137.5,0.8983739837398373,fraction of incident bonds with both ends failed
+point,19200,2196,-87.5,-112.50000000000001,0.9,fraction of incident bonds with both ends failed
+point,19200,2197,-87.5,-87.5,0.88,fraction of incident bonds with both ends failed
+point,19200,2198,-87.5,-62.5,0.9,fraction of incident bonds with both ends failed
+point,19200,2199,-87.5,-37.5,0.912,fraction of incident bonds with both ends failed
+point,19200,2200,-87.5,-12.5,0.908,fraction of incident bonds with both ends failed
+point,19200,2201,-87.5,12.5,0.908,fraction of incident bonds with both ends failed
+point,19200,2202,-87.5,37.5,0.912,fraction of incident bonds with both ends failed
+point,19200,2203,-87.5,62.5,0.9,fraction of incident bonds with both ends failed
+point,19200,2204,-87.5,87.5,0.88,fraction of incident bonds with both ends failed
+point,19200,2205,-87.5,112.50000000000001,0.896,fraction of incident bonds with both ends failed
+point,19200,2206,-87.5,137.5,0.9024390243902439,fraction of incident bonds with both ends failed
+point,19200,2207,-87.5,162.50000000000003,0.8883928571428571,fraction of incident bonds with both ends failed
+point,19200,2208,-87.5,187.5,0.9202127659574468,fraction of incident bonds with both ends failed
+point,19200,2209,-87.5,212.50000000000003,0.958904109589041,fraction of incident bonds with both ends failed
+point,19200,2210,-62.5,-237.5,0.6410256410256411,fraction of incident bonds with both ends failed
+point,19200,2211,-62.5,-212.50000000000003,0.9074074074074074,fraction of incident bonds with both ends failed
+point,19200,2212,-62.5,-187.5,0.8921568627450981,fraction of incident bonds with both ends failed
+point,19200,2213,-62.5,-162.50000000000003,0.8823529411764706,fraction of incident bonds with both ends failed
+point,19200,2214,-62.5,-137.5,0.912,fraction of incident bonds with both ends failed
+point,19200,2215,-62.5,-112.50000000000001,0.9,fraction of incident bonds with both ends failed
+point,19200,2216,-62.5,-87.5,0.892,fraction of incident bonds with both ends failed
+point,19200,2217,-62.5,-62.5,0.9,fraction of incident bonds with both ends failed
+point,19200,2218,-62.5,-37.5,0.904,fraction of incident bonds with both ends failed
+point,19200,2219,-62.5,-12.5,0.896,fraction of incident bonds with both ends failed
+point,19200,2220,-62.5,12.5,0.896,fraction of incident bonds with both ends failed
+point,19200,2221,-62.5,37.5,0.908,fraction of incident bonds with both ends failed
+point,19200,2222,-62.5,62.5,0.904,fraction of incident bonds with both ends failed
+point,19200,2223,-62.5,87.5,0.896,fraction of incident bonds with both ends failed
+point,19200,2224,-62.5,112.50000000000001,0.9,fraction of incident bonds with both ends failed
+point,19200,2225,-62.5,137.5,0.912,fraction of incident bonds with both ends failed
+point,19200,2226,-62.5,162.50000000000003,0.8823529411764706,fraction of incident bonds with both ends failed
+point,19200,2227,-62.5,187.5,0.8921568627450981,fraction of incident bonds with both ends failed
+point,19200,2228,-62.5,212.50000000000003,0.9074074074074074,fraction of incident bonds with both ends failed
+point,19200,2229,-62.5,237.5,0.6324786324786325,fraction of incident bonds with both ends failed
+point,19200,2230,-37.5,-237.5,0.6744186046511628,fraction of incident bonds with both ends failed
+point,19200,2231,-37.5,-212.50000000000003,0.867816091954023,fraction of incident bonds with both ends failed
+point,19200,2232,-37.5,-187.5,0.8564814814814815,fraction of incident bonds with both ends failed
+point,19200,2233,-37.5,-162.50000000000003,0.8658536585365854,fraction of incident bonds with both ends failed
+point,19200,2234,-37.5,-137.5,0.888,fraction of incident bonds with both ends failed
+point,19200,2235,-37.5,-112.50000000000001,0.892,fraction of incident bonds with both ends failed
+point,19200,2236,-37.5,-87.5,0.892,fraction of incident bonds with both ends failed
+point,19200,2237,-37.5,-62.5,0.904,fraction of incident bonds with both ends failed
+point,19200,2238,-37.5,-37.5,0.908,fraction of incident bonds with both ends failed
+point,19200,2239,-37.5,-12.5,0.912,fraction of incident bonds with both ends failed
+point,19200,2240,-37.5,12.5,0.912,fraction of incident bonds with both ends failed
+point,19200,2241,-37.5,37.5,0.908,fraction of incident bonds with both ends failed
+point,19200,2242,-37.5,62.5,0.904,fraction of incident bonds with both ends failed
+point,19200,2243,-37.5,87.5,0.892,fraction of incident bonds with both ends failed
+point,19200,2244,-37.5,112.50000000000001,0.892,fraction of incident bonds with both ends failed
+point,19200,2245,-37.5,137.5,0.884,fraction of incident bonds with both ends failed
+point,19200,2246,-37.5,162.50000000000003,0.8658536585365854,fraction of incident bonds with both ends failed
+point,19200,2247,-37.5,187.5,0.8564814814814815,fraction of incident bonds with both ends failed
+point,19200,2248,-37.5,212.50000000000003,0.867816091954023,fraction of incident bonds with both ends failed
+point,19200,2249,-37.5,237.5,0.6744186046511628,fraction of incident bonds with both ends failed
+point,19200,2250,-12.5,-237.5,0.6865671641791045,fraction of incident bonds with both ends failed
+point,19200,2251,-12.5,-212.50000000000003,0.8547486033519553,fraction of incident bonds with both ends failed
+point,19200,2252,-12.5,-187.5,0.8513513513513513,fraction of incident bonds with both ends failed
+point,19200,2253,-12.5,-162.50000000000003,0.852,fraction of incident bonds with both ends failed
+point,19200,2254,-12.5,-137.5,0.888,fraction of incident bonds with both ends failed
+point,19200,2255,-12.5,-112.50000000000001,0.888,fraction of incident bonds with both ends failed
+point,19200,2256,-12.5,-87.5,0.896,fraction of incident bonds with both ends failed
+point,19200,2257,-12.5,-62.5,0.904,fraction of incident bonds with both ends failed
+point,19200,2258,-12.5,-37.5,0.908,fraction of incident bonds with both ends failed
+point,19200,2259,-12.5,-12.5,0.924,fraction of incident bonds with both ends failed
+point,19200,2260,-12.5,12.5,0.928,fraction of incident bonds with both ends failed
+point,19200,2261,-12.5,37.5,0.904,fraction of incident bonds with both ends failed
+point,19200,2262,-12.5,62.5,0.908,fraction of incident bonds with both ends failed
+point,19200,2263,-12.5,87.5,0.896,fraction of incident bonds with both ends failed
+point,19200,2264,-12.5,112.50000000000001,0.888,fraction of incident bonds with both ends failed
+point,19200,2265,-12.5,137.5,0.888,fraction of incident bonds with both ends failed
+point,19200,2266,-12.5,162.50000000000003,0.852,fraction of incident bonds with both ends failed
+point,19200,2267,-12.5,187.5,0.8513513513513513,fraction of incident bonds with both ends failed
+point,19200,2268,-12.5,212.50000000000003,0.8547486033519553,fraction of incident bonds with both ends failed
+point,19200,2269,-12.5,237.5,0.6865671641791045,fraction of incident bonds with both ends failed
+point,19200,2270,12.5,-237.5,0.6791044776119403,fraction of incident bonds with both ends failed
+point,19200,2271,12.5,-212.50000000000003,0.8379888268156425,fraction of incident bonds with both ends failed
+point,19200,2272,12.5,-187.5,0.8378378378378378,fraction of incident bonds with both ends failed
+point,19200,2273,12.5,-162.50000000000003,0.844,fraction of incident bonds with both ends failed
+point,19200,2274,12.5,-137.5,0.884,fraction of incident bonds with both ends failed
+point,19200,2275,12.5,-112.50000000000001,0.88,fraction of incident bonds with both ends failed
+point,19200,2276,12.5,-87.5,0.896,fraction of incident bonds with both ends failed
+point,19200,2277,12.5,-62.5,0.9,fraction of incident bonds with both ends failed
+point,19200,2278,12.5,-37.5,0.9,fraction of incident bonds with both ends failed
+point,19200,2279,12.5,-12.5,0.92,fraction of incident bonds with both ends failed
+point,19200,2280,12.5,12.5,0.92,fraction of incident bonds with both ends failed
+point,19200,2281,12.5,37.5,0.9,fraction of incident bonds with both ends failed
+point,19200,2282,12.5,62.5,0.9,fraction of incident bonds with both ends failed
+point,19200,2283,12.5,87.5,0.896,fraction of incident bonds with both ends failed
+point,19200,2284,12.5,112.50000000000001,0.884,fraction of incident bonds with both ends failed
+point,19200,2285,12.5,137.5,0.884,fraction of incident bonds with both ends failed
+point,19200,2286,12.5,162.50000000000003,0.848,fraction of incident bonds with both ends failed
+point,19200,2287,12.5,187.5,0.8378378378378378,fraction of incident bonds with both ends failed
+point,19200,2288,12.5,212.50000000000003,0.8435754189944135,fraction of incident bonds with both ends failed
+point,19200,2289,12.5,237.5,0.6791044776119403,fraction of incident bonds with both ends failed
+point,19200,2290,37.5,-237.5,0.5813953488372093,fraction of incident bonds with both ends failed
+point,19200,2291,37.5,-212.50000000000003,0.867816091954023,fraction of incident bonds with both ends failed
+point,19200,2292,37.5,-187.5,0.8472222222222222,fraction of incident bonds with both ends failed
+point,19200,2293,37.5,-162.50000000000003,0.8455284552845529,fraction of incident bonds with both ends failed
+point,19200,2294,37.5,-137.5,0.876,fraction of incident bonds with both ends failed
+point,19200,2295,37.5,-112.50000000000001,0.868,fraction of incident bonds with both ends failed
+point,19200,2296,37.5,-87.5,0.88,fraction of incident bonds with both ends failed
+point,19200,2297,37.5,-62.5,0.896,fraction of incident bonds with both ends failed
+point,19200,2298,37.5,-37.5,0.9,fraction of incident bonds with both ends failed
+point,19200,2299,37.5,-12.5,0.9,fraction of incident bonds with both ends failed
+point,19200,2300,37.5,12.5,0.9,fraction of incident bonds with both ends failed
+point,19200,2301,37.5,37.5,0.9,fraction of incident bonds with both ends failed
+point,19200,2302,37.5,62.5,0.9,fraction of incident bonds with both ends failed
+point,19200,2303,37.5,87.5,0.88,fraction of incident bonds with both ends failed
+point,19200,2304,37.5,112.50000000000001,0.872,fraction of incident bonds with both ends failed
+point,19200,2305,37.5,137.5,0.88,fraction of incident bonds with both ends failed
+point,19200,2306,37.5,162.50000000000003,0.8495934959349594,fraction of incident bonds with both ends failed
+point,19200,2307,37.5,187.5,0.8472222222222222,fraction of incident bonds with both ends failed
+point,19200,2308,37.5,212.50000000000003,0.8620689655172413,fraction of incident bonds with both ends failed
+point,19200,2309,37.5,237.5,0.5658914728682171,fraction of incident bonds with both ends failed
+point,19200,2310,62.5,-237.5,0.41025641025641024,fraction of incident bonds with both ends failed
+point,19200,2311,62.5,-212.50000000000003,0.8950617283950617,fraction of incident bonds with both ends failed
+point,19200,2312,62.5,-187.5,0.8725490196078431,fraction of incident bonds with both ends failed
+point,19200,2313,62.5,-162.50000000000003,0.8529411764705882,fraction of incident bonds with both ends failed
+point,19200,2314,62.5,-137.5,0.888,fraction of incident bonds with both ends failed
+point,19200,2315,62.5,-112.50000000000001,0.876,fraction of incident bonds with both ends failed
+point,19200,2316,62.5,-87.5,0.876,fraction of incident bonds with both ends failed
+point,19200,2317,62.5,-62.5,0.876,fraction of incident bonds with both ends failed
+point,19200,2318,62.5,-37.5,0.86,fraction of incident bonds with both ends failed
+point,19200,2319,62.5,-12.5,0.872,fraction of incident bonds with both ends failed
+point,19200,2320,62.5,12.5,0.88,fraction of incident bonds with both ends failed
+point,19200,2321,62.5,37.5,0.86,fraction of incident bonds with both ends failed
+point,19200,2322,62.5,62.5,0.876,fraction of incident bonds with both ends failed
+point,19200,2323,62.5,87.5,0.876,fraction of incident bonds with both ends failed
+point,19200,2324,62.5,112.50000000000001,0.876,fraction of incident bonds with both ends failed
+point,19200,2325,62.5,137.5,0.888,fraction of incident bonds with both ends failed
+point,19200,2326,62.5,162.50000000000003,0.8529411764705882,fraction of incident bonds with both ends failed
+point,19200,2327,62.5,187.5,0.8725490196078431,fraction of incident bonds with both ends failed
+point,19200,2328,62.5,212.50000000000003,0.8950617283950617,fraction of incident bonds with both ends failed
+point,19200,2329,62.5,237.5,0.42735042735042733,fraction of incident bonds with both ends failed
+point,19200,2330,87.5,-212.50000000000003,0.9178082191780822,fraction of incident bonds with both ends failed
+point,19200,2331,87.5,-187.5,0.8617021276595744,fraction of incident bonds with both ends failed
+point,19200,2332,87.5,-162.50000000000003,0.8348214285714286,fraction of incident bonds with both ends failed
+point,19200,2333,87.5,-137.5,0.8699186991869918,fraction of incident bonds with both ends failed
+point,19200,2334,87.5,-112.50000000000001,0.832,fraction of incident bonds with both ends failed
+point,19200,2335,87.5,-87.5,0.812,fraction of incident bonds with both ends failed
+point,19200,2336,87.5,-62.5,0.828,fraction of incident bonds with both ends failed
+point,19200,2337,87.5,-37.5,0.812,fraction of incident bonds with both ends failed
+point,19200,2338,87.5,-12.5,0.808,fraction of incident bonds with both ends failed
+point,19200,2339,87.5,12.5,0.808,fraction of incident bonds with both ends failed
+point,19200,2340,87.5,37.5,0.816,fraction of incident bonds with both ends failed
+point,19200,2341,87.5,62.5,0.828,fraction of incident bonds with both ends failed
+point,19200,2342,87.5,87.5,0.816,fraction of incident bonds with both ends failed
+point,19200,2343,87.5,112.50000000000001,0.852,fraction of incident bonds with both ends failed
+point,19200,2344,87.5,137.5,0.8658536585365854,fraction of incident bonds with both ends failed
+point,19200,2345,87.5,162.50000000000003,0.8482142857142857,fraction of incident bonds with both ends failed
+point,19200,2346,87.5,187.5,0.8617021276595744,fraction of incident bonds with both ends failed
+point,19200,2347,87.5,212.50000000000003,0.952054794520548,fraction of incident bonds with both ends failed
+point,19200,2348,112.50000000000001,-212.50000000000003,0.76,fraction of incident bonds with both ends failed
+point,19200,2349,112.50000000000001,-187.5,0.8072289156626506,fraction of incident bonds with both ends failed
+point,19200,2350,112.50000000000001,-162.50000000000003,0.6995073891625616,fraction of incident bonds with both ends failed
+point,19200,2351,112.50000000000001,-137.5,0.703862660944206,fraction of incident bonds with both ends failed
+point,19200,2352,112.50000000000001,-112.50000000000001,0.7056451612903226,fraction of incident bonds with both ends failed
+point,19200,2353,112.50000000000001,-87.5,0.744,fraction of incident bonds with both ends failed
+point,19200,2354,112.50000000000001,-62.5,0.78,fraction of incident bonds with both ends failed
+point,19200,2355,112.50000000000001,-37.5,0.784,fraction of incident bonds with both ends failed
+point,19200,2356,112.50000000000001,-12.5,0.784,fraction of incident bonds with both ends failed
+point,19200,2357,112.50000000000001,12.5,0.768,fraction of incident bonds with both ends failed
+point,19200,2358,112.50000000000001,37.5,0.796,fraction of incident bonds with both ends failed
+point,19200,2359,112.50000000000001,62.5,0.808,fraction of incident bonds with both ends failed
+point,19200,2360,112.50000000000001,87.5,0.772,fraction of incident bonds with both ends failed
+point,19200,2361,112.50000000000001,112.50000000000001,0.7580645161290323,fraction of incident bonds with both ends failed
+point,19200,2362,112.50000000000001,137.5,0.703862660944206,fraction of incident bonds with both ends failed
+point,19200,2363,112.50000000000001,162.50000000000003,0.729064039408867,fraction of incident bonds with both ends failed
+point,19200,2364,112.50000000000001,187.5,0.8132530120481928,fraction of incident bonds with both ends failed
+point,19200,2365,112.50000000000001,212.50000000000003,0.824,fraction of incident bonds with both ends failed
+point,19200,2366,137.5,-187.5,0.5942028985507246,fraction of incident bonds with both ends failed
+point,19200,2367,137.5,-162.50000000000003,0.5747126436781609,fraction of incident bonds with both ends failed
+point,19200,2368,137.5,-137.5,0.5645933014354066,fraction of incident bonds with both ends failed
+point,19200,2369,137.5,-112.50000000000001,0.5965665236051502,fraction of incident bonds with both ends failed
+point,19200,2370,137.5,-87.5,0.6260162601626016,fraction of incident bonds with both ends failed
+point,19200,2371,137.5,-62.5,0.668,fraction of incident bonds with both ends failed
+point,19200,2372,137.5,-37.5,0.672,fraction of incident bonds with both ends failed
+point,19200,2373,137.5,-12.5,0.684,fraction of incident bonds with both ends failed
+point,19200,2374,137.5,12.5,0.684,fraction of incident bonds with both ends failed
+point,19200,2375,137.5,37.5,0.68,fraction of incident bonds with both ends failed
+point,19200,2376,137.5,62.5,0.684,fraction of incident bonds with both ends failed
+point,19200,2377,137.5,87.5,0.6300813008130082,fraction of incident bonds with both ends failed
+point,19200,2378,137.5,112.50000000000001,0.6223175965665236,fraction of incident bonds with both ends failed
+point,19200,2379,137.5,137.5,0.5598086124401914,fraction of incident bonds with both ends failed
+point,19200,2380,137.5,162.50000000000003,0.5977011494252874,fraction of incident bonds with both ends failed
+point,19200,2381,137.5,187.5,0.6376811594202898,fraction of incident bonds with both ends failed
+point,19200,2382,162.50000000000003,-187.5,0.5045871559633027,fraction of incident bonds with both ends failed
+point,19200,2383,162.50000000000003,-162.50000000000003,0.4375,fraction of incident bonds with both ends failed
+point,19200,2384,162.50000000000003,-137.5,0.4482758620689655,fraction of incident bonds with both ends failed
+point,19200,2385,162.50000000000003,-112.50000000000001,0.4729064039408867,fraction of incident bonds with both ends failed
+point,19200,2386,162.50000000000003,-87.5,0.5714285714285714,fraction of incident bonds with both ends failed
+point,19200,2387,162.50000000000003,-62.5,0.5546218487394958,fraction of incident bonds with both ends failed
+point,19200,2388,162.50000000000003,-37.5,0.5894308943089431,fraction of incident bonds with both ends failed
+point,19200,2389,162.50000000000003,-12.5,0.564,fraction of incident bonds with both ends failed
+point,19200,2390,162.50000000000003,12.5,0.624,fraction of incident bonds with both ends failed
+point,19200,2391,162.50000000000003,37.5,0.7113821138211383,fraction of incident bonds with both ends failed
+point,19200,2392,162.50000000000003,62.5,0.5798319327731093,fraction of incident bonds with both ends failed
+point,19200,2393,162.50000000000003,87.5,0.5758928571428571,fraction of incident bonds with both ends failed
+point,19200,2394,162.50000000000003,112.50000000000001,0.5024630541871922,fraction of incident bonds with both ends failed
+point,19200,2395,162.50000000000003,137.5,0.45977011494252873,fraction of incident bonds with both ends failed
+point,19200,2396,162.50000000000003,162.50000000000003,0.4861111111111111,fraction of incident bonds with both ends failed
+point,19200,2397,162.50000000000003,187.5,0.5412844036697247,fraction of incident bonds with both ends failed
+point,19200,2398,187.5,-162.50000000000003,0.5321100917431193,fraction of incident bonds with both ends failed
+point,19200,2399,187.5,-137.5,0.427536231884058,fraction of incident bonds with both ends failed
+point,19200,2400,187.5,-112.50000000000001,0.4578313253012048,fraction of incident bonds with both ends failed
+point,19200,2401,187.5,-87.5,0.4734042553191489,fraction of incident bonds with both ends failed
+point,19200,2402,187.5,-62.5,0.5,fraction of incident bonds with both ends failed
+point,19200,2403,187.5,-37.5,0.4537037037037037,fraction of incident bonds with both ends failed
+point,19200,2404,187.5,-12.5,0.5540540540540541,fraction of incident bonds with both ends failed
+point,19200,2405,187.5,12.5,0.5900900900900901,fraction of incident bonds with both ends failed
+point,19200,2406,187.5,37.5,0.5972222222222222,fraction of incident bonds with both ends failed
+point,19200,2407,187.5,62.5,0.5147058823529411,fraction of incident bonds with both ends failed
+point,19200,2408,187.5,87.5,0.5,fraction of incident bonds with both ends failed
+point,19200,2409,187.5,112.50000000000001,0.46987951807228917,fraction of incident bonds with both ends failed
+point,19200,2410,187.5,137.5,0.463768115942029,fraction of incident bonds with both ends failed
+point,19200,2411,187.5,162.50000000000003,0.5137614678899083,fraction of incident bonds with both ends failed
+point,19200,2412,212.50000000000003,-112.50000000000001,0.496,fraction of incident bonds with both ends failed
+point,19200,2413,212.50000000000003,-87.5,0.5684931506849316,fraction of incident bonds with both ends failed
+point,19200,2414,212.50000000000003,-62.5,0.5802469135802469,fraction of incident bonds with both ends failed
+point,19200,2415,212.50000000000003,-37.5,0.4540229885057471,fraction of incident bonds with both ends failed
+point,19200,2416,212.50000000000003,-12.5,0.4748603351955307,fraction of incident bonds with both ends failed
+point,19200,2417,212.50000000000003,12.5,0.6089385474860335,fraction of incident bonds with both ends failed
+point,19200,2418,212.50000000000003,37.5,0.5402298850574713,fraction of incident bonds with both ends failed
+point,19200,2419,212.50000000000003,62.5,0.5864197530864198,fraction of incident bonds with both ends failed
+point,19200,2420,212.50000000000003,87.5,0.5342465753424658,fraction of incident bonds with both ends failed
+point,19200,2421,212.50000000000003,112.50000000000001,0.528,fraction of incident bonds with both ends failed
+point,19200,2422,237.5,-62.5,0.1794871794871795,fraction of incident bonds with both ends failed
+point,19200,2423,237.5,-37.5,0.10852713178294573,fraction of incident bonds with both ends failed
+point,19200,2424,237.5,-12.5,0.09701492537313433,fraction of incident bonds with both ends failed
+point,19200,2425,237.5,12.5,0.06716417910447761,fraction of incident bonds with both ends failed
+point,19200,2426,237.5,37.5,0.06976744186046512,fraction of incident bonds with both ends failed
+point,19200,2427,237.5,62.5,0.10256410256410256,fraction of incident bonds with both ends failed
+point,48000,2,-62.5,-237.5,3.0,rank by mass
+point,48000,7,-37.5,-237.5,3.0,rank by mass
+point,48000,13,-12.5,-237.5,3.0,rank by mass
+point,48000,19,12.5,-237.5,3.0,rank by mass
+point,48000,25,37.5,-237.5,3.0,rank by mass
+point,48000,30,62.5,-237.5,3.0,rank by mass
+point,48000,35,-112.50000000000001,-212.50000000000003,3.0,rank by mass
+point,48000,42,-87.5,-212.50000000000003,3.0,rank by mass
+point,48000,51,-62.5,-212.50000000000003,3.0,rank by mass
+point,48000,61,-37.5,-212.50000000000003,3.0,rank by mass
+point,48000,71,-12.5,-212.50000000000003,3.0,rank by mass
+point,48000,81,12.5,-212.50000000000003,3.0,rank by mass
+point,48000,91,37.5,-212.50000000000003,3.0,rank by mass
+point,48000,101,62.5,-212.50000000000003,7.0,rank by mass
+point,48000,110,87.5,-212.50000000000003,8.0,rank by mass
+point,48000,117,112.50000000000001,-212.50000000000003,30.0,rank by mass
+point,48000,121,-162.50000000000003,-187.5,3.0,rank by mass
+point,48000,126,-137.5,-187.5,3.0,rank by mass
+point,48000,135,-112.50000000000001,-187.5,3.0,rank by mass
+point,48000,146,-87.5,-187.5,3.0,rank by mass
+point,48000,158,-62.5,-187.5,3.0,rank by mass
+point,48000,170,-37.5,-187.5,3.0,rank by mass
+point,48000,183,-12.5,-187.5,3.0,rank by mass
+point,48000,197,12.5,-187.5,3.0,rank by mass
+point,48000,210,37.5,-187.5,3.0,rank by mass
+point,48000,222,62.5,-187.5,99.0,rank by mass
+point,48000,234,87.5,-187.5,104.0,rank by mass
+point,48000,245,112.50000000000001,-187.5,1.0,rank by mass
+point,48000,254,137.5,-187.5,1.0,rank by mass
+point,48000,259,162.50000000000003,-187.5,1.0,rank by mass
+point,48000,261,-187.5,-162.50000000000003,3.0,rank by mass
+point,48000,266,-162.50000000000003,-162.50000000000003,3.0,rank by mass
+point,48000,275,-137.5,-162.50000000000003,3.0,rank by mass
+point,48000,286,-112.50000000000001,-162.50000000000003,3.0,rank by mass
+point,48000,299,-87.5,-162.50000000000003,3.0,rank by mass
+point,48000,313,-62.5,-162.50000000000003,3.0,rank by mass
+point,48000,327,-37.5,-162.50000000000003,3.0,rank by mass
+point,48000,342,-12.5,-162.50000000000003,3.0,rank by mass
+point,48000,358,12.5,-162.50000000000003,3.0,rank by mass
+point,48000,373,37.5,-162.50000000000003,3.0,rank by mass
+point,48000,387,62.5,-162.50000000000003,118.0,rank by mass
+point,48000,401,87.5,-162.50000000000003,123.0,rank by mass
+point,48000,414,112.50000000000001,-162.50000000000003,1.0,rank by mass
+point,48000,425,137.5,-162.50000000000003,1.0,rank by mass
+point,48000,434,162.50000000000003,-162.50000000000003,1.0,rank by mass
+point,48000,439,187.5,-162.50000000000003,1.0,rank by mass
+point,48000,444,-187.5,-137.5,3.0,rank by mass
+point,48000,453,-162.50000000000003,-137.5,3.0,rank by mass
+point,48000,464,-137.5,-137.5,3.0,rank by mass
+point,48000,477,-112.50000000000001,-137.5,3.0,rank by mass
+point,48000,492,-87.5,-137.5,3.0,rank by mass
+point,48000,508,-62.5,-137.5,3.0,rank by mass
+point,48000,524,-37.5,-137.5,3.0,rank by mass
+point,48000,540,-12.5,-137.5,3.0,rank by mass
+point,48000,556,12.5,-137.5,3.0,rank by mass
+point,48000,572,37.5,-137.5,37.0,rank by mass
+point,48000,588,62.5,-137.5,18.0,rank by mass
+point,48000,604,87.5,-137.5,1.0,rank by mass
+point,48000,619,112.50000000000001,-137.5,1.0,rank by mass
+point,48000,632,137.5,-137.5,1.0,rank by mass
+point,48000,643,162.50000000000003,-137.5,1.0,rank by mass
+point,48000,652,187.5,-137.5,1.0,rank by mass
+point,48000,659,-212.50000000000003,-112.50000000000001,3.0,rank by mass
+point,48000,667,-187.5,-112.50000000000001,3.0,rank by mass
+point,48000,678,-162.50000000000003,-112.50000000000001,3.0,rank by mass
+point,48000,691,-137.5,-112.50000000000001,3.0,rank by mass
+point,48000,706,-112.50000000000001,-112.50000000000001,3.0,rank by mass
+point,48000,722,-87.5,-112.50000000000001,3.0,rank by mass
+point,48000,739,-62.5,-112.50000000000001,3.0,rank by mass
+point,48000,757,-37.5,-112.50000000000001,3.0,rank by mass
+point,48000,775,-12.5,-112.50000000000001,3.0,rank by mass
+point,48000,793,12.5,-112.50000000000001,3.0,rank by mass
+point,48000,811,37.5,-112.50000000000001,21.0,rank by mass
+point,48000,829,62.5,-112.50000000000001,157.0,rank by mass
+point,48000,846,87.5,-112.50000000000001,1.0,rank by mass
+point,48000,862,112.50000000000001,-112.50000000000001,1.0,rank by mass
+point,48000,877,137.5,-112.50000000000001,1.0,rank by mass
+point,48000,890,162.50000000000003,-112.50000000000001,1.0,rank by mass
+point,48000,901,187.5,-112.50000000000001,1.0,rank by mass
+point,48000,909,212.50000000000003,-112.50000000000001,1.0,rank by mass
+point,48000,916,-212.50000000000003,-87.5,3.0,rank by mass
+point,48000,926,-187.5,-87.5,3.0,rank by mass
+point,48000,939,-162.50000000000003,-87.5,3.0,rank by mass
+point,48000,954,-137.5,-87.5,3.0,rank by mass
+point,48000,970,-112.50000000000001,-87.5,3.0,rank by mass
+point,48000,987,-87.5,-87.5,3.0,rank by mass
+point,48000,1005,-62.5,-87.5,3.0,rank by mass
+point,48000,1023,-37.5,-87.5,3.0,rank by mass
+point,48000,1041,-12.5,-87.5,3.0,rank by mass
+point,48000,1059,12.5,-87.5,3.0,rank by mass
+point,48000,1077,37.5,-87.5,22.0,rank by mass
+point,48000,1095,62.5,-87.5,1.0,rank by mass
+point,48000,1113,87.5,-87.5,1.0,rank by mass
+point,48000,1130,112.50000000000001,-87.5,1.0,rank by mass
+point,48000,1146,137.5,-87.5,1.0,rank by mass
+point,48000,1161,162.50000000000003,-87.5,1.0,rank by mass
+point,48000,1174,187.5,-87.5,1.0,rank by mass
+point,48000,1184,212.50000000000003,-87.5,1.0,rank by mass
+point,48000,1190,-237.5,-62.5,4.0,rank by mass
+point,48000,1197,-212.50000000000003,-62.5,4.0,rank by mass
+point,48000,1208,-187.5,-62.5,205.0,rank by mass
+point,48000,1221,-162.50000000000003,-62.5,3.0,rank by mass
+point,48000,1236,-137.5,-62.5,3.0,rank by mass
+point,48000,1253,-112.50000000000001,-62.5,3.0,rank by mass
+point,48000,1271,-87.5,-62.5,3.0,rank by mass
+point,48000,1289,-62.5,-62.5,3.0,rank by mass
+point,48000,1308,-37.5,-62.5,3.0,rank by mass
+point,48000,1328,-12.5,-62.5,3.0,rank by mass
+point,48000,1348,12.5,-62.5,7.0,rank by mass
+point,48000,1368,37.5,-62.5,263.0,rank by mass
+point,48000,1387,62.5,-62.5,1.0,rank by mass
+point,48000,1405,87.5,-62.5,1.0,rank by mass
+point,48000,1423,112.50000000000001,-62.5,1.0,rank by mass
+point,48000,1440,137.5,-62.5,1.0,rank by mass
+point,48000,1455,162.50000000000003,-62.5,1.0,rank by mass
+point,48000,1468,187.5,-62.5,1.0,rank by mass
+point,48000,1479,212.50000000000003,-62.5,1.0,rank by mass
+point,48000,1486,237.5,-62.5,1.0,rank by mass
+point,48000,1491,-237.5,-37.5,4.0,rank by mass
+point,48000,1499,-212.50000000000003,-37.5,4.0,rank by mass
+point,48000,1510,-187.5,-37.5,4.0,rank by mass
+point,48000,1523,-162.50000000000003,-37.5,290.0,rank by mass
+point,48000,1538,-137.5,-37.5,43.0,rank by mass
+point,48000,1555,-112.50000000000001,-37.5,302.0,rank by mass
+point,48000,1573,-87.5,-37.5,313.0,rank by mass
+point,48000,1592,-62.5,-37.5,3.0,rank by mass
+point,48000,1612,-37.5,-37.5,346.0,rank by mass
+point,48000,1632,-12.5,-37.5,366.0,rank by mass
+point,48000,1652,12.5,-37.5,386.0,rank by mass
+point,48000,1672,37.5,-37.5,406.0,rank by mass
+point,48000,1692,62.5,-37.5,426.0,rank by mass
+point,48000,1711,87.5,-37.5,1.0,rank by mass
+point,48000,1729,112.50000000000001,-37.5,1.0,rank by mass
+point,48000,1746,137.5,-37.5,1.0,rank by mass
+point,48000,1761,162.50000000000003,-37.5,1.0,rank by mass
+point,48000,1774,187.5,-37.5,1.0,rank by mass
+point,48000,1785,212.50000000000003,-37.5,1.0,rank by mass
+point,48000,1793,237.5,-37.5,1.0,rank by mass
+point,48000,1799,-237.5,-12.5,4.0,rank by mass
+point,48000,1807,-212.50000000000003,-12.5,4.0,rank by mass
+point,48000,1819,-187.5,-12.5,4.0,rank by mass
+point,48000,1834,-162.50000000000003,-12.5,4.0,rank by mass
+point,48000,1850,-137.5,-12.5,4.0,rank by mass
+point,48000,1867,-112.50000000000001,-12.5,4.0,rank by mass
+point,48000,1885,-87.5,-12.5,472.0,rank by mass
+point,48000,1904,-62.5,-12.5,488.0,rank by mass
+point,48000,1924,-37.5,-12.5,508.0,rank by mass
+point,48000,1944,-12.5,-12.5,528.0,rank by mass
+point,48000,1964,12.5,-12.5,548.0,rank by mass
+point,48000,1984,37.5,-12.5,568.0,rank by mass
+point,48000,2004,62.5,-12.5,1.0,rank by mass
+point,48000,2023,87.5,-12.5,1.0,rank by mass
+point,48000,2041,112.50000000000001,-12.5,1.0,rank by mass
+point,48000,2058,137.5,-12.5,1.0,rank by mass
+point,48000,2074,162.50000000000003,-12.5,1.0,rank by mass
+point,48000,2089,187.5,-12.5,1.0,rank by mass
+point,48000,2101,212.50000000000003,-12.5,1.0,rank by mass
+point,48000,2109,237.5,-12.5,1.0,rank by mass
+point,48000,2115,-237.5,12.5,4.0,rank by mass
+point,48000,2123,-212.50000000000003,12.5,4.0,rank by mass
+point,48000,2135,-187.5,12.5,4.0,rank by mass
+point,48000,2150,-162.50000000000003,12.5,4.0,rank by mass
+point,48000,2166,-137.5,12.5,4.0,rank by mass
+point,48000,2183,-112.50000000000001,12.5,4.0,rank by mass
+point,48000,2201,-87.5,12.5,659.0,rank by mass
+point,48000,2220,-62.5,12.5,675.0,rank by mass
+point,48000,2240,-37.5,12.5,695.0,rank by mass
+point,48000,2260,-12.5,12.5,715.0,rank by mass
+point,48000,2280,12.5,12.5,735.0,rank by mass
+point,48000,2300,37.5,12.5,755.0,rank by mass
+point,48000,2320,62.5,12.5,775.0,rank by mass
+point,48000,2339,87.5,12.5,1.0,rank by mass
+point,48000,2357,112.50000000000001,12.5,1.0,rank by mass
+point,48000,2374,137.5,12.5,1.0,rank by mass
+point,48000,2390,162.50000000000003,12.5,1.0,rank by mass
+point,48000,2405,187.5,12.5,1.0,rank by mass
+point,48000,2417,212.50000000000003,12.5,1.0,rank by mass
+point,48000,2425,237.5,12.5,1.0,rank by mass
+point,48000,2431,-237.5,37.5,4.0,rank by mass
+point,48000,2439,-212.50000000000003,37.5,4.0,rank by mass
+point,48000,2450,-187.5,37.5,4.0,rank by mass
+point,48000,2463,-162.50000000000003,37.5,808.0,rank by mass
+point,48000,2478,-137.5,37.5,815.0,rank by mass
+point,48000,2495,-112.50000000000001,37.5,820.0,rank by mass
+point,48000,2513,-87.5,37.5,830.0,rank by mass
+point,48000,2532,-62.5,37.5,848.0,rank by mass
+point,48000,2552,-37.5,37.5,868.0,rank by mass
+point,48000,2572,-12.5,37.5,888.0,rank by mass
+point,48000,2592,12.5,37.5,908.0,rank by mass
+point,48000,2612,37.5,37.5,926.0,rank by mass
+point,48000,2632,62.5,37.5,946.0,rank by mass
+point,48000,2651,87.5,37.5,1.0,rank by mass
+point,48000,2669,112.50000000000001,37.5,1.0,rank by mass
+point,48000,2686,137.5,37.5,1.0,rank by mass
+point,48000,2701,162.50000000000003,37.5,1.0,rank by mass
+point,48000,2714,187.5,37.5,1.0,rank by mass
+point,48000,2725,212.50000000000003,37.5,1.0,rank by mass
+point,48000,2733,237.5,37.5,1.0,rank by mass
+point,48000,2738,-237.5,62.5,4.0,rank by mass
+point,48000,2745,-212.50000000000003,62.5,958.0,rank by mass
+point,48000,2756,-187.5,62.5,960.0,rank by mass
+point,48000,2769,-162.50000000000003,62.5,2.0,rank by mass
+point,48000,2784,-137.5,62.5,2.0,rank by mass
+point,48000,2801,-112.50000000000001,62.5,2.0,rank by mass
+point,48000,2819,-87.5,62.5,2.0,rank by mass
+point,48000,2837,-62.5,62.5,2.0,rank by mass
+point,48000,2856,-37.5,62.5,2.0,rank by mass
+point,48000,2876,-12.5,62.5,984.0,rank by mass
+point,48000,2896,12.5,62.5,999.0,rank by mass
+point,48000,2916,37.5,62.5,1017.0,rank by mass
+point,48000,2935,62.5,62.5,1.0,rank by mass
+point,48000,2953,87.5,62.5,1.0,rank by mass
+point,48000,2971,112.50000000000001,62.5,1.0,rank by mass
+point,48000,2988,137.5,62.5,1.0,rank by mass
+point,48000,3003,162.50000000000003,62.5,1.0,rank by mass
+point,48000,3016,187.5,62.5,1.0,rank by mass
+point,48000,3027,212.50000000000003,62.5,1.0,rank by mass
+point,48000,3034,237.5,62.5,1.0,rank by mass
+point,48000,3040,-212.50000000000003,87.5,1030.0,rank by mass
+point,48000,3050,-187.5,87.5,2.0,rank by mass
+point,48000,3063,-162.50000000000003,87.5,2.0,rank by mass
+point,48000,3078,-137.5,87.5,2.0,rank by mass
+point,48000,3094,-112.50000000000001,87.5,2.0,rank by mass
+point,48000,3111,-87.5,87.5,2.0,rank by mass
+point,48000,3129,-62.5,87.5,2.0,rank by mass
+point,48000,3147,-37.5,87.5,2.0,rank by mass
+point,48000,3165,-12.5,87.5,1037.0,rank by mass
+point,48000,3183,12.5,87.5,60.0,rank by mass
+point,48000,3201,37.5,87.5,26.0,rank by mass
+point,48000,3219,62.5,87.5,1.0,rank by mass
+point,48000,3237,87.5,87.5,1.0,rank by mass
+point,48000,3254,112.50000000000001,87.5,1.0,rank by mass
+point,48000,3270,137.5,87.5,1.0,rank by mass
+point,48000,3285,162.50000000000003,87.5,1.0,rank by mass
+point,48000,3298,187.5,87.5,1.0,rank by mass
+point,48000,3308,212.50000000000003,87.5,1.0,rank by mass
+point,48000,3315,-212.50000000000003,112.50000000000001,2.0,rank by mass
+point,48000,3323,-187.5,112.50000000000001,2.0,rank by mass
+point,48000,3334,-162.50000000000003,112.50000000000001,2.0,rank by mass
+point,48000,3347,-137.5,112.50000000000001,2.0,rank by mass
+point,48000,3362,-112.50000000000001,112.50000000000001,2.0,rank by mass
+point,48000,3378,-87.5,112.50000000000001,2.0,rank by mass
+point,48000,3395,-62.5,112.50000000000001,2.0,rank by mass
+point,48000,3413,-37.5,112.50000000000001,2.0,rank by mass
+point,48000,3431,-12.5,112.50000000000001,2.0,rank by mass
+point,48000,3449,12.5,112.50000000000001,2.0,rank by mass
+point,48000,3467,37.5,112.50000000000001,1084.0,rank by mass
+point,48000,3485,62.5,112.50000000000001,26.0,rank by mass
+point,48000,3502,87.5,112.50000000000001,1.0,rank by mass
+point,48000,3518,112.50000000000001,112.50000000000001,1.0,rank by mass
+point,48000,3533,137.5,112.50000000000001,1.0,rank by mass
+point,48000,3546,162.50000000000003,112.50000000000001,1.0,rank by mass
+point,48000,3557,187.5,112.50000000000001,1.0,rank by mass
+point,48000,3565,212.50000000000003,112.50000000000001,1.0,rank by mass
+point,48000,3572,-187.5,137.5,2.0,rank by mass
+point,48000,3581,-162.50000000000003,137.5,2.0,rank by mass
+point,48000,3592,-137.5,137.5,2.0,rank by mass
+point,48000,3605,-112.50000000000001,137.5,2.0,rank by mass
+point,48000,3620,-87.5,137.5,2.0,rank by mass
+point,48000,3636,-62.5,137.5,2.0,rank by mass
+point,48000,3652,-37.5,137.5,2.0,rank by mass
+point,48000,3668,-12.5,137.5,2.0,rank by mass
+point,48000,3684,12.5,137.5,2.0,rank by mass
+point,48000,3700,37.5,137.5,2.0,rank by mass
+point,48000,3716,62.5,137.5,6.0,rank by mass
+point,48000,3732,87.5,137.5,1.0,rank by mass
+point,48000,3747,112.50000000000001,137.5,1.0,rank by mass
+point,48000,3760,137.5,137.5,1.0,rank by mass
+point,48000,3771,162.50000000000003,137.5,1.0,rank by mass
+point,48000,3780,187.5,137.5,1.0,rank by mass
+point,48000,3785,-187.5,162.50000000000003,2.0,rank by mass
+point,48000,3790,-162.50000000000003,162.50000000000003,2.0,rank by mass
+point,48000,3799,-137.5,162.50000000000003,2.0,rank by mass
+point,48000,3810,-112.50000000000001,162.50000000000003,2.0,rank by mass
+point,48000,3823,-87.5,162.50000000000003,2.0,rank by mass
+point,48000,3837,-62.5,162.50000000000003,2.0,rank by mass
+point,48000,3851,-37.5,162.50000000000003,2.0,rank by mass
+point,48000,3866,-12.5,162.50000000000003,2.0,rank by mass
+point,48000,3882,12.5,162.50000000000003,2.0,rank by mass
+point,48000,3897,37.5,162.50000000000003,2.0,rank by mass
+point,48000,3911,62.5,162.50000000000003,9.0,rank by mass
+point,48000,3925,87.5,162.50000000000003,68.0,rank by mass
+point,48000,3938,112.50000000000001,162.50000000000003,1.0,rank by mass
+point,48000,3949,137.5,162.50000000000003,1.0,rank by mass
+point,48000,3958,162.50000000000003,162.50000000000003,1.0,rank by mass
+point,48000,3963,187.5,162.50000000000003,1.0,rank by mass
+point,48000,3965,-162.50000000000003,187.5,2.0,rank by mass
+point,48000,3970,-137.5,187.5,2.0,rank by mass
+point,48000,3979,-112.50000000000001,187.5,2.0,rank by mass
+point,48000,3990,-87.5,187.5,2.0,rank by mass
+point,48000,4002,-62.5,187.5,2.0,rank by mass
+point,48000,4014,-37.5,187.5,2.0,rank by mass
+point,48000,4027,-12.5,187.5,2.0,rank by mass
+point,48000,4041,12.5,187.5,2.0,rank by mass
+point,48000,4054,37.5,187.5,2.0,rank by mass
+point,48000,4066,62.5,187.5,63.0,rank by mass
+point,48000,4078,87.5,187.5,1121.0,rank by mass
+point,48000,4089,112.50000000000001,187.5,29.0,rank by mass
+point,48000,4098,137.5,187.5,1.0,rank by mass
+point,48000,4103,162.50000000000003,187.5,1.0,rank by mass
+point,48000,4107,-112.50000000000001,212.50000000000003,2.0,rank by mass
+point,48000,4114,-87.5,212.50000000000003,2.0,rank by mass
+point,48000,4123,-62.5,212.50000000000003,2.0,rank by mass
+point,48000,4133,-37.5,212.50000000000003,2.0,rank by mass
+point,48000,4143,-12.5,212.50000000000003,2.0,rank by mass
+point,48000,4153,12.5,212.50000000000003,2.0,rank by mass
+point,48000,4163,37.5,212.50000000000003,2.0,rank by mass
+point,48000,4173,62.5,212.50000000000003,2.0,rank by mass
+point,48000,4182,87.5,212.50000000000003,6.0,rank by mass
+point,48000,4189,112.50000000000001,212.50000000000003,16.0,rank by mass
+point,48000,4194,-62.5,237.5,2.0,rank by mass
+point,48000,4199,-37.5,237.5,2.0,rank by mass
+point,48000,4205,-12.5,237.5,2.0,rank by mass
+point,48000,4211,12.5,237.5,2.0,rank by mass
+point,48000,4217,37.5,237.5,2.0,rank by mass
+point,48000,4222,62.5,237.5,2.0,rank by mass
+disk,14400,2112,-237.5,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2113,-237.5,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2114,-237.5,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2115,-237.5,12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2116,-237.5,37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2117,-237.5,62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2118,-212.50000000000003,-112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2119,-212.50000000000003,-87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2120,-212.50000000000003,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2121,-212.50000000000003,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2122,-212.50000000000003,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2123,-212.50000000000003,12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2124,-212.50000000000003,37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2125,-212.50000000000003,62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2126,-212.50000000000003,87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2127,-212.50000000000003,112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2128,-187.5,-162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2129,-187.5,-137.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2130,-187.5,-112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2131,-187.5,-87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2132,-187.5,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2133,-187.5,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2134,-187.5,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2135,-187.5,12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2136,-187.5,37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2137,-187.5,62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2138,-187.5,87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2139,-187.5,112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2140,-187.5,137.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2141,-187.5,162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2142,-162.50000000000003,-187.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2143,-162.50000000000003,-162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2144,-162.50000000000003,-137.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2145,-162.50000000000003,-112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2146,-162.50000000000003,-87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2147,-162.50000000000003,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2148,-162.50000000000003,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2149,-162.50000000000003,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2150,-162.50000000000003,12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2151,-162.50000000000003,37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2152,-162.50000000000003,62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2153,-162.50000000000003,87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2154,-162.50000000000003,112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2155,-162.50000000000003,137.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2156,-162.50000000000003,162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2157,-162.50000000000003,187.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2158,-137.5,-187.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2159,-137.5,-162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2160,-137.5,-137.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2161,-137.5,-112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2162,-137.5,-87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2163,-137.5,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2164,-137.5,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2165,-137.5,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2166,-137.5,12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2167,-137.5,37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2168,-137.5,62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2169,-137.5,87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2170,-137.5,112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2171,-137.5,137.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2172,-137.5,162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2173,-137.5,187.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2174,-112.50000000000001,-212.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2175,-112.50000000000001,-187.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2176,-112.50000000000001,-162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2177,-112.50000000000001,-137.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2178,-112.50000000000001,-112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2179,-112.50000000000001,-87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2180,-112.50000000000001,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2181,-112.50000000000001,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2182,-112.50000000000001,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2183,-112.50000000000001,12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2184,-112.50000000000001,37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2185,-112.50000000000001,62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2186,-112.50000000000001,87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2187,-112.50000000000001,112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2188,-112.50000000000001,137.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2189,-112.50000000000001,162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2190,-112.50000000000001,187.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2191,-112.50000000000001,212.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2192,-87.5,-212.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2193,-87.5,-187.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2194,-87.5,-162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2195,-87.5,-137.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2196,-87.5,-112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2197,-87.5,-87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2198,-87.5,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2199,-87.5,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2200,-87.5,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2201,-87.5,12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2202,-87.5,37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2203,-87.5,62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2204,-87.5,87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2205,-87.5,112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2206,-87.5,137.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2207,-87.5,162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2208,-87.5,187.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2209,-87.5,212.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2210,-62.5,-237.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2211,-62.5,-212.50000000000003,0.024691358024691357,fraction of incident bonds with both ends failed
+disk,14400,2212,-62.5,-187.5,0.06862745098039216,fraction of incident bonds with both ends failed
+disk,14400,2213,-62.5,-162.50000000000003,0.04201680672268908,fraction of incident bonds with both ends failed
+disk,14400,2214,-62.5,-137.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2215,-62.5,-112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2216,-62.5,-87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2217,-62.5,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2218,-62.5,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2219,-62.5,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2220,-62.5,12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2221,-62.5,37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2222,-62.5,62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2223,-62.5,87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2224,-62.5,112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2225,-62.5,137.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2226,-62.5,162.50000000000003,0.04201680672268908,fraction of incident bonds with both ends failed
+disk,14400,2227,-62.5,187.5,0.06862745098039216,fraction of incident bonds with both ends failed
+disk,14400,2228,-62.5,212.50000000000003,0.018518518518518517,fraction of incident bonds with both ends failed
+disk,14400,2229,-62.5,237.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2230,-37.5,-237.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2231,-37.5,-212.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2232,-37.5,-187.5,0.12962962962962962,fraction of incident bonds with both ends failed
+disk,14400,2233,-37.5,-162.50000000000003,0.15447154471544716,fraction of incident bonds with both ends failed
+disk,14400,2234,-37.5,-137.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2235,-37.5,-112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2236,-37.5,-87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2237,-37.5,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2238,-37.5,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2239,-37.5,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2240,-37.5,12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2241,-37.5,37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2242,-37.5,62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2243,-37.5,87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2244,-37.5,112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2245,-37.5,137.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2246,-37.5,162.50000000000003,0.15447154471544716,fraction of incident bonds with both ends failed
+disk,14400,2247,-37.5,187.5,0.12962962962962962,fraction of incident bonds with both ends failed
+disk,14400,2248,-37.5,212.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2249,-37.5,237.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2250,-12.5,-237.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2251,-12.5,-212.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2252,-12.5,-187.5,0.12612612612612611,fraction of incident bonds with both ends failed
+disk,14400,2253,-12.5,-162.50000000000003,0.232,fraction of incident bonds with both ends failed
+disk,14400,2254,-12.5,-137.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2255,-12.5,-112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2256,-12.5,-87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2257,-12.5,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2258,-12.5,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2259,-12.5,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2260,-12.5,12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2261,-12.5,37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2262,-12.5,62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2263,-12.5,87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2264,-12.5,112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2265,-12.5,137.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2266,-12.5,162.50000000000003,0.232,fraction of incident bonds with both ends failed
+disk,14400,2267,-12.5,187.5,0.12612612612612611,fraction of incident bonds with both ends failed
+disk,14400,2268,-12.5,212.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2269,-12.5,237.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2270,12.5,-237.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2271,12.5,-212.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2272,12.5,-187.5,0.13513513513513514,fraction of incident bonds with both ends failed
+disk,14400,2273,12.5,-162.50000000000003,0.232,fraction of incident bonds with both ends failed
+disk,14400,2274,12.5,-137.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2275,12.5,-112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2276,12.5,-87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2277,12.5,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2278,12.5,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2279,12.5,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2280,12.5,12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2281,12.5,37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2282,12.5,62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2283,12.5,87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2284,12.5,112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2285,12.5,137.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2286,12.5,162.50000000000003,0.232,fraction of incident bonds with both ends failed
+disk,14400,2287,12.5,187.5,0.12612612612612611,fraction of incident bonds with both ends failed
+disk,14400,2288,12.5,212.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2289,12.5,237.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2290,37.5,-237.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2291,37.5,-212.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2292,37.5,-187.5,0.12962962962962962,fraction of incident bonds with both ends failed
+disk,14400,2293,37.5,-162.50000000000003,0.15447154471544716,fraction of incident bonds with both ends failed
+disk,14400,2294,37.5,-137.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2295,37.5,-112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2296,37.5,-87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2297,37.5,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2298,37.5,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2299,37.5,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2300,37.5,12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2301,37.5,37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2302,37.5,62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2303,37.5,87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2304,37.5,112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2305,37.5,137.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2306,37.5,162.50000000000003,0.15447154471544716,fraction of incident bonds with both ends failed
+disk,14400,2307,37.5,187.5,0.12962962962962962,fraction of incident bonds with both ends failed
+disk,14400,2308,37.5,212.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2309,37.5,237.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2310,62.5,-237.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2311,62.5,-212.50000000000003,0.018518518518518517,fraction of incident bonds with both ends failed
+disk,14400,2312,62.5,-187.5,0.06862745098039216,fraction of incident bonds with both ends failed
+disk,14400,2313,62.5,-162.50000000000003,0.04201680672268908,fraction of incident bonds with both ends failed
+disk,14400,2314,62.5,-137.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2315,62.5,-112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2316,62.5,-87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2317,62.5,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2318,62.5,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2319,62.5,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2320,62.5,12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2321,62.5,37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2322,62.5,62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2323,62.5,87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2324,62.5,112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2325,62.5,137.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2326,62.5,162.50000000000003,0.04201680672268908,fraction of incident bonds with both ends failed
+disk,14400,2327,62.5,187.5,0.06862745098039216,fraction of incident bonds with both ends failed
+disk,14400,2328,62.5,212.50000000000003,0.018518518518518517,fraction of incident bonds with both ends failed
+disk,14400,2329,62.5,237.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2330,87.5,-212.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2331,87.5,-187.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2332,87.5,-162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2333,87.5,-137.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2334,87.5,-112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2335,87.5,-87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2336,87.5,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2337,87.5,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2338,87.5,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2339,87.5,12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2340,87.5,37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2341,87.5,62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2342,87.5,87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2343,87.5,112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2344,87.5,137.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2345,87.5,162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2346,87.5,187.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2347,87.5,212.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2348,112.50000000000001,-212.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2349,112.50000000000001,-187.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2350,112.50000000000001,-162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2351,112.50000000000001,-137.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2352,112.50000000000001,-112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2353,112.50000000000001,-87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2354,112.50000000000001,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2355,112.50000000000001,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2356,112.50000000000001,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2357,112.50000000000001,12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2358,112.50000000000001,37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2359,112.50000000000001,62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2360,112.50000000000001,87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2361,112.50000000000001,112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2362,112.50000000000001,137.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2363,112.50000000000001,162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2364,112.50000000000001,187.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2365,112.50000000000001,212.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2366,137.5,-187.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2367,137.5,-162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2368,137.5,-137.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2369,137.5,-112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2370,137.5,-87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2371,137.5,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2372,137.5,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2373,137.5,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2374,137.5,12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2375,137.5,37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2376,137.5,62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2377,137.5,87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2378,137.5,112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2379,137.5,137.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2380,137.5,162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2381,137.5,187.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2382,162.50000000000003,-187.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2383,162.50000000000003,-162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2384,162.50000000000003,-137.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2385,162.50000000000003,-112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2386,162.50000000000003,-87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2387,162.50000000000003,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2388,162.50000000000003,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2389,162.50000000000003,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2390,162.50000000000003,12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2391,162.50000000000003,37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2392,162.50000000000003,62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2393,162.50000000000003,87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2394,162.50000000000003,112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2395,162.50000000000003,137.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2396,162.50000000000003,162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2397,162.50000000000003,187.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2398,187.5,-162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2399,187.5,-137.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2400,187.5,-112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2401,187.5,-87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2402,187.5,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2403,187.5,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2404,187.5,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2405,187.5,12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2406,187.5,37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2407,187.5,62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2408,187.5,87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2409,187.5,112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2410,187.5,137.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2411,187.5,162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,14400,2412,212.50000000000003,-112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2413,212.50000000000003,-87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2414,212.50000000000003,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2415,212.50000000000003,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2416,212.50000000000003,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2417,212.50000000000003,12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2418,212.50000000000003,37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2419,212.50000000000003,62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2420,212.50000000000003,87.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2421,212.50000000000003,112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,14400,2422,237.5,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2423,237.5,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2424,237.5,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2425,237.5,12.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2426,237.5,37.5,0.0,fraction of incident bonds with both ends failed
+disk,14400,2427,237.5,62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2112,-237.5,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2113,-237.5,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2114,-237.5,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2115,-237.5,12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2116,-237.5,37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2117,-237.5,62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2118,-212.50000000000003,-112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,19200,2119,-212.50000000000003,-87.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2120,-212.50000000000003,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2121,-212.50000000000003,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2122,-212.50000000000003,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2123,-212.50000000000003,12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2124,-212.50000000000003,37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2125,-212.50000000000003,62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2126,-212.50000000000003,87.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2127,-212.50000000000003,112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,19200,2128,-187.5,-162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,19200,2129,-187.5,-137.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2130,-187.5,-112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,19200,2131,-187.5,-87.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2132,-187.5,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2133,-187.5,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2134,-187.5,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2135,-187.5,12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2136,-187.5,37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2137,-187.5,62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2138,-187.5,87.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2139,-187.5,112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,19200,2140,-187.5,137.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2141,-187.5,162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,19200,2142,-162.50000000000003,-187.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2143,-162.50000000000003,-162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,19200,2144,-162.50000000000003,-137.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2145,-162.50000000000003,-112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,19200,2146,-162.50000000000003,-87.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2147,-162.50000000000003,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2148,-162.50000000000003,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2149,-162.50000000000003,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2150,-162.50000000000003,12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2151,-162.50000000000003,37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2152,-162.50000000000003,62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2153,-162.50000000000003,87.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2154,-162.50000000000003,112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,19200,2155,-162.50000000000003,137.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2156,-162.50000000000003,162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,19200,2157,-162.50000000000003,187.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2158,-137.5,-187.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2159,-137.5,-162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,19200,2160,-137.5,-137.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2161,-137.5,-112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,19200,2162,-137.5,-87.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2163,-137.5,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2164,-137.5,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2165,-137.5,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2166,-137.5,12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2167,-137.5,37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2168,-137.5,62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2169,-137.5,87.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2170,-137.5,112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,19200,2171,-137.5,137.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2172,-137.5,162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,19200,2173,-137.5,187.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2174,-112.50000000000001,-212.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,19200,2175,-112.50000000000001,-187.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2176,-112.50000000000001,-162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,19200,2177,-112.50000000000001,-137.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2178,-112.50000000000001,-112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,19200,2179,-112.50000000000001,-87.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2180,-112.50000000000001,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2181,-112.50000000000001,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2182,-112.50000000000001,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2183,-112.50000000000001,12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2184,-112.50000000000001,37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2185,-112.50000000000001,62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2186,-112.50000000000001,87.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2187,-112.50000000000001,112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,19200,2188,-112.50000000000001,137.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2189,-112.50000000000001,162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,19200,2190,-112.50000000000001,187.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2191,-112.50000000000001,212.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,19200,2192,-87.5,-212.50000000000003,0.3767123287671233,fraction of incident bonds with both ends failed
+disk,19200,2193,-87.5,-187.5,0.2127659574468085,fraction of incident bonds with both ends failed
+disk,19200,2194,-87.5,-162.50000000000003,0.10267857142857142,fraction of incident bonds with both ends failed
+disk,19200,2195,-87.5,-137.5,0.06910569105691057,fraction of incident bonds with both ends failed
+disk,19200,2196,-87.5,-112.50000000000001,0.016,fraction of incident bonds with both ends failed
+disk,19200,2197,-87.5,-87.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2198,-87.5,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2199,-87.5,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2200,-87.5,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2201,-87.5,12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2202,-87.5,37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2203,-87.5,62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2204,-87.5,87.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2205,-87.5,112.50000000000001,0.016,fraction of incident bonds with both ends failed
+disk,19200,2206,-87.5,137.5,0.06097560975609756,fraction of incident bonds with both ends failed
+disk,19200,2207,-87.5,162.50000000000003,0.11160714285714286,fraction of incident bonds with both ends failed
+disk,19200,2208,-87.5,187.5,0.2127659574468085,fraction of incident bonds with both ends failed
+disk,19200,2209,-87.5,212.50000000000003,0.3835616438356164,fraction of incident bonds with both ends failed
+disk,19200,2210,-62.5,-237.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2211,-62.5,-212.50000000000003,0.38271604938271603,fraction of incident bonds with both ends failed
+disk,19200,2212,-62.5,-187.5,0.3382352941176471,fraction of incident bonds with both ends failed
+disk,19200,2213,-62.5,-162.50000000000003,0.28991596638655465,fraction of incident bonds with both ends failed
+disk,19200,2214,-62.5,-137.5,0.156,fraction of incident bonds with both ends failed
+disk,19200,2215,-62.5,-112.50000000000001,0.184,fraction of incident bonds with both ends failed
+disk,19200,2216,-62.5,-87.5,0.028,fraction of incident bonds with both ends failed
+disk,19200,2217,-62.5,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2218,-62.5,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2219,-62.5,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2220,-62.5,12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2221,-62.5,37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2222,-62.5,62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2223,-62.5,87.5,0.028,fraction of incident bonds with both ends failed
+disk,19200,2224,-62.5,112.50000000000001,0.184,fraction of incident bonds with both ends failed
+disk,19200,2225,-62.5,137.5,0.16,fraction of incident bonds with both ends failed
+disk,19200,2226,-62.5,162.50000000000003,0.28991596638655465,fraction of incident bonds with both ends failed
+disk,19200,2227,-62.5,187.5,0.3333333333333333,fraction of incident bonds with both ends failed
+disk,19200,2228,-62.5,212.50000000000003,0.38271604938271603,fraction of incident bonds with both ends failed
+disk,19200,2229,-62.5,237.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2230,-37.5,-237.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2231,-37.5,-212.50000000000003,0.3505747126436782,fraction of incident bonds with both ends failed
+disk,19200,2232,-37.5,-187.5,0.375,fraction of incident bonds with both ends failed
+disk,19200,2233,-37.5,-162.50000000000003,0.4065040650406504,fraction of incident bonds with both ends failed
+disk,19200,2234,-37.5,-137.5,0.236,fraction of incident bonds with both ends failed
+disk,19200,2235,-37.5,-112.50000000000001,0.232,fraction of incident bonds with both ends failed
+disk,19200,2236,-37.5,-87.5,0.132,fraction of incident bonds with both ends failed
+disk,19200,2237,-37.5,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2238,-37.5,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2239,-37.5,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2240,-37.5,12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2241,-37.5,37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2242,-37.5,62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2243,-37.5,87.5,0.132,fraction of incident bonds with both ends failed
+disk,19200,2244,-37.5,112.50000000000001,0.232,fraction of incident bonds with both ends failed
+disk,19200,2245,-37.5,137.5,0.244,fraction of incident bonds with both ends failed
+disk,19200,2246,-37.5,162.50000000000003,0.4065040650406504,fraction of incident bonds with both ends failed
+disk,19200,2247,-37.5,187.5,0.375,fraction of incident bonds with both ends failed
+disk,19200,2248,-37.5,212.50000000000003,0.3563218390804598,fraction of incident bonds with both ends failed
+disk,19200,2249,-37.5,237.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2250,-12.5,-237.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2251,-12.5,-212.50000000000003,0.3128491620111732,fraction of incident bonds with both ends failed
+disk,19200,2252,-12.5,-187.5,0.40540540540540543,fraction of incident bonds with both ends failed
+disk,19200,2253,-12.5,-162.50000000000003,0.452,fraction of incident bonds with both ends failed
+disk,19200,2254,-12.5,-137.5,0.296,fraction of incident bonds with both ends failed
+disk,19200,2255,-12.5,-112.50000000000001,0.284,fraction of incident bonds with both ends failed
+disk,19200,2256,-12.5,-87.5,0.168,fraction of incident bonds with both ends failed
+disk,19200,2257,-12.5,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2258,-12.5,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2259,-12.5,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2260,-12.5,12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2261,-12.5,37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2262,-12.5,62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2263,-12.5,87.5,0.168,fraction of incident bonds with both ends failed
+disk,19200,2264,-12.5,112.50000000000001,0.284,fraction of incident bonds with both ends failed
+disk,19200,2265,-12.5,137.5,0.296,fraction of incident bonds with both ends failed
+disk,19200,2266,-12.5,162.50000000000003,0.452,fraction of incident bonds with both ends failed
+disk,19200,2267,-12.5,187.5,0.4009009009009009,fraction of incident bonds with both ends failed
+disk,19200,2268,-12.5,212.50000000000003,0.3128491620111732,fraction of incident bonds with both ends failed
+disk,19200,2269,-12.5,237.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2270,12.5,-237.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2271,12.5,-212.50000000000003,0.3128491620111732,fraction of incident bonds with both ends failed
+disk,19200,2272,12.5,-187.5,0.40540540540540543,fraction of incident bonds with both ends failed
+disk,19200,2273,12.5,-162.50000000000003,0.452,fraction of incident bonds with both ends failed
+disk,19200,2274,12.5,-137.5,0.296,fraction of incident bonds with both ends failed
+disk,19200,2275,12.5,-112.50000000000001,0.284,fraction of incident bonds with both ends failed
+disk,19200,2276,12.5,-87.5,0.168,fraction of incident bonds with both ends failed
+disk,19200,2277,12.5,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2278,12.5,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2279,12.5,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2280,12.5,12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2281,12.5,37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2282,12.5,62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2283,12.5,87.5,0.168,fraction of incident bonds with both ends failed
+disk,19200,2284,12.5,112.50000000000001,0.284,fraction of incident bonds with both ends failed
+disk,19200,2285,12.5,137.5,0.296,fraction of incident bonds with both ends failed
+disk,19200,2286,12.5,162.50000000000003,0.452,fraction of incident bonds with both ends failed
+disk,19200,2287,12.5,187.5,0.4009009009009009,fraction of incident bonds with both ends failed
+disk,19200,2288,12.5,212.50000000000003,0.3128491620111732,fraction of incident bonds with both ends failed
+disk,19200,2289,12.5,237.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2290,37.5,-237.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2291,37.5,-212.50000000000003,0.3563218390804598,fraction of incident bonds with both ends failed
+disk,19200,2292,37.5,-187.5,0.375,fraction of incident bonds with both ends failed
+disk,19200,2293,37.5,-162.50000000000003,0.4065040650406504,fraction of incident bonds with both ends failed
+disk,19200,2294,37.5,-137.5,0.236,fraction of incident bonds with both ends failed
+disk,19200,2295,37.5,-112.50000000000001,0.232,fraction of incident bonds with both ends failed
+disk,19200,2296,37.5,-87.5,0.132,fraction of incident bonds with both ends failed
+disk,19200,2297,37.5,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2298,37.5,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2299,37.5,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2300,37.5,12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2301,37.5,37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2302,37.5,62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2303,37.5,87.5,0.132,fraction of incident bonds with both ends failed
+disk,19200,2304,37.5,112.50000000000001,0.232,fraction of incident bonds with both ends failed
+disk,19200,2305,37.5,137.5,0.236,fraction of incident bonds with both ends failed
+disk,19200,2306,37.5,162.50000000000003,0.4105691056910569,fraction of incident bonds with both ends failed
+disk,19200,2307,37.5,187.5,0.375,fraction of incident bonds with both ends failed
+disk,19200,2308,37.5,212.50000000000003,0.3563218390804598,fraction of incident bonds with both ends failed
+disk,19200,2309,37.5,237.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2310,62.5,-237.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2311,62.5,-212.50000000000003,0.3888888888888889,fraction of incident bonds with both ends failed
+disk,19200,2312,62.5,-187.5,0.3333333333333333,fraction of incident bonds with both ends failed
+disk,19200,2313,62.5,-162.50000000000003,0.28991596638655465,fraction of incident bonds with both ends failed
+disk,19200,2314,62.5,-137.5,0.156,fraction of incident bonds with both ends failed
+disk,19200,2315,62.5,-112.50000000000001,0.184,fraction of incident bonds with both ends failed
+disk,19200,2316,62.5,-87.5,0.032,fraction of incident bonds with both ends failed
+disk,19200,2317,62.5,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2318,62.5,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2319,62.5,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2320,62.5,12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2321,62.5,37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2322,62.5,62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2323,62.5,87.5,0.036,fraction of incident bonds with both ends failed
+disk,19200,2324,62.5,112.50000000000001,0.184,fraction of incident bonds with both ends failed
+disk,19200,2325,62.5,137.5,0.156,fraction of incident bonds with both ends failed
+disk,19200,2326,62.5,162.50000000000003,0.28991596638655465,fraction of incident bonds with both ends failed
+disk,19200,2327,62.5,187.5,0.3382352941176471,fraction of incident bonds with both ends failed
+disk,19200,2328,62.5,212.50000000000003,0.3888888888888889,fraction of incident bonds with both ends failed
+disk,19200,2329,62.5,237.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2330,87.5,-212.50000000000003,0.3767123287671233,fraction of incident bonds with both ends failed
+disk,19200,2331,87.5,-187.5,0.2127659574468085,fraction of incident bonds with both ends failed
+disk,19200,2332,87.5,-162.50000000000003,0.10267857142857142,fraction of incident bonds with both ends failed
+disk,19200,2333,87.5,-137.5,0.06910569105691057,fraction of incident bonds with both ends failed
+disk,19200,2334,87.5,-112.50000000000001,0.016,fraction of incident bonds with both ends failed
+disk,19200,2335,87.5,-87.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2336,87.5,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2337,87.5,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2338,87.5,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2339,87.5,12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2340,87.5,37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2341,87.5,62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2342,87.5,87.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2343,87.5,112.50000000000001,0.016,fraction of incident bonds with both ends failed
+disk,19200,2344,87.5,137.5,0.07723577235772358,fraction of incident bonds with both ends failed
+disk,19200,2345,87.5,162.50000000000003,0.10267857142857142,fraction of incident bonds with both ends failed
+disk,19200,2346,87.5,187.5,0.2074468085106383,fraction of incident bonds with both ends failed
+disk,19200,2347,87.5,212.50000000000003,0.3767123287671233,fraction of incident bonds with both ends failed
+disk,19200,2348,112.50000000000001,-212.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,19200,2349,112.50000000000001,-187.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2350,112.50000000000001,-162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,19200,2351,112.50000000000001,-137.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2352,112.50000000000001,-112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,19200,2353,112.50000000000001,-87.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2354,112.50000000000001,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2355,112.50000000000001,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2356,112.50000000000001,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2357,112.50000000000001,12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2358,112.50000000000001,37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2359,112.50000000000001,62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2360,112.50000000000001,87.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2361,112.50000000000001,112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,19200,2362,112.50000000000001,137.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2363,112.50000000000001,162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,19200,2364,112.50000000000001,187.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2365,112.50000000000001,212.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,19200,2366,137.5,-187.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2367,137.5,-162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,19200,2368,137.5,-137.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2369,137.5,-112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,19200,2370,137.5,-87.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2371,137.5,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2372,137.5,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2373,137.5,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2374,137.5,12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2375,137.5,37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2376,137.5,62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2377,137.5,87.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2378,137.5,112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,19200,2379,137.5,137.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2380,137.5,162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,19200,2381,137.5,187.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2382,162.50000000000003,-187.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2383,162.50000000000003,-162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,19200,2384,162.50000000000003,-137.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2385,162.50000000000003,-112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,19200,2386,162.50000000000003,-87.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2387,162.50000000000003,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2388,162.50000000000003,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2389,162.50000000000003,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2390,162.50000000000003,12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2391,162.50000000000003,37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2392,162.50000000000003,62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2393,162.50000000000003,87.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2394,162.50000000000003,112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,19200,2395,162.50000000000003,137.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2396,162.50000000000003,162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,19200,2397,162.50000000000003,187.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2398,187.5,-162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,19200,2399,187.5,-137.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2400,187.5,-112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,19200,2401,187.5,-87.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2402,187.5,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2403,187.5,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2404,187.5,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2405,187.5,12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2406,187.5,37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2407,187.5,62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2408,187.5,87.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2409,187.5,112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,19200,2410,187.5,137.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2411,187.5,162.50000000000003,0.0,fraction of incident bonds with both ends failed
+disk,19200,2412,212.50000000000003,-112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,19200,2413,212.50000000000003,-87.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2414,212.50000000000003,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2415,212.50000000000003,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2416,212.50000000000003,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2417,212.50000000000003,12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2418,212.50000000000003,37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2419,212.50000000000003,62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2420,212.50000000000003,87.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2421,212.50000000000003,112.50000000000001,0.0,fraction of incident bonds with both ends failed
+disk,19200,2422,237.5,-62.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2423,237.5,-37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2424,237.5,-12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2425,237.5,12.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2426,237.5,37.5,0.0,fraction of incident bonds with both ends failed
+disk,19200,2427,237.5,62.5,0.0,fraction of incident bonds with both ends failed
+disk,48000,2,-62.5,-237.5,1.0,rank by mass
+disk,48000,7,-37.5,-237.5,1.0,rank by mass
+disk,48000,13,-12.5,-237.5,1.0,rank by mass
+disk,48000,19,12.5,-237.5,1.0,rank by mass
+disk,48000,25,37.5,-237.5,1.0,rank by mass
+disk,48000,30,62.5,-237.5,1.0,rank by mass
+disk,48000,35,-112.50000000000001,-212.50000000000003,1.0,rank by mass
+disk,48000,42,-87.5,-212.50000000000003,1.0,rank by mass
+disk,48000,51,-62.5,-212.50000000000003,1.0,rank by mass
+disk,48000,61,-37.5,-212.50000000000003,1.0,rank by mass
+disk,48000,71,-12.5,-212.50000000000003,1.0,rank by mass
+disk,48000,81,12.5,-212.50000000000003,1.0,rank by mass
+disk,48000,91,37.5,-212.50000000000003,1.0,rank by mass
+disk,48000,101,62.5,-212.50000000000003,1.0,rank by mass
+disk,48000,110,87.5,-212.50000000000003,1.0,rank by mass
+disk,48000,117,112.50000000000001,-212.50000000000003,1.0,rank by mass
+disk,48000,121,-162.50000000000003,-187.5,1.0,rank by mass
+disk,48000,126,-137.5,-187.5,1.0,rank by mass
+disk,48000,135,-112.50000000000001,-187.5,1.0,rank by mass
+disk,48000,146,-87.5,-187.5,1.0,rank by mass
+disk,48000,158,-62.5,-187.5,1.0,rank by mass
+disk,48000,170,-37.5,-187.5,1.0,rank by mass
+disk,48000,183,-12.5,-187.5,1.0,rank by mass
+disk,48000,197,12.5,-187.5,1.0,rank by mass
+disk,48000,210,37.5,-187.5,1.0,rank by mass
+disk,48000,222,62.5,-187.5,1.0,rank by mass
+disk,48000,234,87.5,-187.5,1.0,rank by mass
+disk,48000,245,112.50000000000001,-187.5,1.0,rank by mass
+disk,48000,254,137.5,-187.5,1.0,rank by mass
+disk,48000,259,162.50000000000003,-187.5,1.0,rank by mass
+disk,48000,261,-187.5,-162.50000000000003,1.0,rank by mass
+disk,48000,266,-162.50000000000003,-162.50000000000003,1.0,rank by mass
+disk,48000,275,-137.5,-162.50000000000003,1.0,rank by mass
+disk,48000,286,-112.50000000000001,-162.50000000000003,1.0,rank by mass
+disk,48000,299,-87.5,-162.50000000000003,1.0,rank by mass
+disk,48000,313,-62.5,-162.50000000000003,1.0,rank by mass
+disk,48000,327,-37.5,-162.50000000000003,1.0,rank by mass
+disk,48000,342,-12.5,-162.50000000000003,1.0,rank by mass
+disk,48000,358,12.5,-162.50000000000003,1.0,rank by mass
+disk,48000,373,37.5,-162.50000000000003,1.0,rank by mass
+disk,48000,387,62.5,-162.50000000000003,1.0,rank by mass
+disk,48000,401,87.5,-162.50000000000003,1.0,rank by mass
+disk,48000,414,112.50000000000001,-162.50000000000003,1.0,rank by mass
+disk,48000,425,137.5,-162.50000000000003,1.0,rank by mass
+disk,48000,434,162.50000000000003,-162.50000000000003,1.0,rank by mass
+disk,48000,439,187.5,-162.50000000000003,1.0,rank by mass
+disk,48000,444,-187.5,-137.5,1.0,rank by mass
+disk,48000,453,-162.50000000000003,-137.5,1.0,rank by mass
+disk,48000,464,-137.5,-137.5,1.0,rank by mass
+disk,48000,477,-112.50000000000001,-137.5,1.0,rank by mass
+disk,48000,492,-87.5,-137.5,1.0,rank by mass
+disk,48000,508,-62.5,-137.5,1.0,rank by mass
+disk,48000,524,-37.5,-137.5,1.0,rank by mass
+disk,48000,540,-12.5,-137.5,1.0,rank by mass
+disk,48000,556,12.5,-137.5,1.0,rank by mass
+disk,48000,572,37.5,-137.5,1.0,rank by mass
+disk,48000,588,62.5,-137.5,1.0,rank by mass
+disk,48000,604,87.5,-137.5,1.0,rank by mass
+disk,48000,619,112.50000000000001,-137.5,1.0,rank by mass
+disk,48000,632,137.5,-137.5,1.0,rank by mass
+disk,48000,643,162.50000000000003,-137.5,1.0,rank by mass
+disk,48000,652,187.5,-137.5,1.0,rank by mass
+disk,48000,659,-212.50000000000003,-112.50000000000001,1.0,rank by mass
+disk,48000,667,-187.5,-112.50000000000001,1.0,rank by mass
+disk,48000,678,-162.50000000000003,-112.50000000000001,1.0,rank by mass
+disk,48000,691,-137.5,-112.50000000000001,1.0,rank by mass
+disk,48000,706,-112.50000000000001,-112.50000000000001,1.0,rank by mass
+disk,48000,722,-87.5,-112.50000000000001,1.0,rank by mass
+disk,48000,739,-62.5,-112.50000000000001,1.0,rank by mass
+disk,48000,757,-37.5,-112.50000000000001,1.0,rank by mass
+disk,48000,775,-12.5,-112.50000000000001,1.0,rank by mass
+disk,48000,793,12.5,-112.50000000000001,1.0,rank by mass
+disk,48000,811,37.5,-112.50000000000001,1.0,rank by mass
+disk,48000,829,62.5,-112.50000000000001,1.0,rank by mass
+disk,48000,846,87.5,-112.50000000000001,1.0,rank by mass
+disk,48000,862,112.50000000000001,-112.50000000000001,1.0,rank by mass
+disk,48000,877,137.5,-112.50000000000001,1.0,rank by mass
+disk,48000,890,162.50000000000003,-112.50000000000001,1.0,rank by mass
+disk,48000,901,187.5,-112.50000000000001,1.0,rank by mass
+disk,48000,909,212.50000000000003,-112.50000000000001,1.0,rank by mass
+disk,48000,916,-212.50000000000003,-87.5,1.0,rank by mass
+disk,48000,926,-187.5,-87.5,1.0,rank by mass
+disk,48000,939,-162.50000000000003,-87.5,1.0,rank by mass
+disk,48000,954,-137.5,-87.5,1.0,rank by mass
+disk,48000,970,-112.50000000000001,-87.5,1.0,rank by mass
+disk,48000,987,-87.5,-87.5,1.0,rank by mass
+disk,48000,1005,-62.5,-87.5,1.0,rank by mass
+disk,48000,1023,-37.5,-87.5,1.0,rank by mass
+disk,48000,1041,-12.5,-87.5,1.0,rank by mass
+disk,48000,1059,12.5,-87.5,1.0,rank by mass
+disk,48000,1077,37.5,-87.5,1.0,rank by mass
+disk,48000,1095,62.5,-87.5,1.0,rank by mass
+disk,48000,1113,87.5,-87.5,1.0,rank by mass
+disk,48000,1130,112.50000000000001,-87.5,1.0,rank by mass
+disk,48000,1146,137.5,-87.5,1.0,rank by mass
+disk,48000,1161,162.50000000000003,-87.5,1.0,rank by mass
+disk,48000,1174,187.5,-87.5,1.0,rank by mass
+disk,48000,1184,212.50000000000003,-87.5,1.0,rank by mass
+disk,48000,1190,-237.5,-62.5,1.0,rank by mass
+disk,48000,1197,-212.50000000000003,-62.5,1.0,rank by mass
+disk,48000,1208,-187.5,-62.5,1.0,rank by mass
+disk,48000,1221,-162.50000000000003,-62.5,1.0,rank by mass
+disk,48000,1236,-137.5,-62.5,1.0,rank by mass
+disk,48000,1253,-112.50000000000001,-62.5,1.0,rank by mass
+disk,48000,1271,-87.5,-62.5,1.0,rank by mass
+disk,48000,1289,-62.5,-62.5,1.0,rank by mass
+disk,48000,1308,-37.5,-62.5,1.0,rank by mass
+disk,48000,1328,-12.5,-62.5,1.0,rank by mass
+disk,48000,1348,12.5,-62.5,1.0,rank by mass
+disk,48000,1368,37.5,-62.5,1.0,rank by mass
+disk,48000,1387,62.5,-62.5,1.0,rank by mass
+disk,48000,1405,87.5,-62.5,1.0,rank by mass
+disk,48000,1423,112.50000000000001,-62.5,1.0,rank by mass
+disk,48000,1440,137.5,-62.5,1.0,rank by mass
+disk,48000,1455,162.50000000000003,-62.5,1.0,rank by mass
+disk,48000,1468,187.5,-62.5,1.0,rank by mass
+disk,48000,1479,212.50000000000003,-62.5,1.0,rank by mass
+disk,48000,1486,237.5,-62.5,1.0,rank by mass
+disk,48000,1491,-237.5,-37.5,1.0,rank by mass
+disk,48000,1499,-212.50000000000003,-37.5,1.0,rank by mass
+disk,48000,1510,-187.5,-37.5,1.0,rank by mass
+disk,48000,1523,-162.50000000000003,-37.5,1.0,rank by mass
+disk,48000,1538,-137.5,-37.5,1.0,rank by mass
+disk,48000,1555,-112.50000000000001,-37.5,1.0,rank by mass
+disk,48000,1573,-87.5,-37.5,1.0,rank by mass
+disk,48000,1592,-62.5,-37.5,1.0,rank by mass
+disk,48000,1612,-37.5,-37.5,1.0,rank by mass
+disk,48000,1632,-12.5,-37.5,1.0,rank by mass
+disk,48000,1652,12.5,-37.5,1.0,rank by mass
+disk,48000,1672,37.5,-37.5,1.0,rank by mass
+disk,48000,1692,62.5,-37.5,1.0,rank by mass
+disk,48000,1711,87.5,-37.5,1.0,rank by mass
+disk,48000,1729,112.50000000000001,-37.5,1.0,rank by mass
+disk,48000,1746,137.5,-37.5,1.0,rank by mass
+disk,48000,1761,162.50000000000003,-37.5,1.0,rank by mass
+disk,48000,1774,187.5,-37.5,1.0,rank by mass
+disk,48000,1785,212.50000000000003,-37.5,1.0,rank by mass
+disk,48000,1793,237.5,-37.5,1.0,rank by mass
+disk,48000,1799,-237.5,-12.5,1.0,rank by mass
+disk,48000,1807,-212.50000000000003,-12.5,1.0,rank by mass
+disk,48000,1819,-187.5,-12.5,1.0,rank by mass
+disk,48000,1834,-162.50000000000003,-12.5,1.0,rank by mass
+disk,48000,1850,-137.5,-12.5,1.0,rank by mass
+disk,48000,1867,-112.50000000000001,-12.5,1.0,rank by mass
+disk,48000,1885,-87.5,-12.5,1.0,rank by mass
+disk,48000,1904,-62.5,-12.5,1.0,rank by mass
+disk,48000,1924,-37.5,-12.5,1.0,rank by mass
+disk,48000,1944,-12.5,-12.5,1.0,rank by mass
+disk,48000,1964,12.5,-12.5,1.0,rank by mass
+disk,48000,1984,37.5,-12.5,1.0,rank by mass
+disk,48000,2004,62.5,-12.5,1.0,rank by mass
+disk,48000,2023,87.5,-12.5,1.0,rank by mass
+disk,48000,2041,112.50000000000001,-12.5,1.0,rank by mass
+disk,48000,2058,137.5,-12.5,1.0,rank by mass
+disk,48000,2074,162.50000000000003,-12.5,1.0,rank by mass
+disk,48000,2089,187.5,-12.5,1.0,rank by mass
+disk,48000,2101,212.50000000000003,-12.5,1.0,rank by mass
+disk,48000,2109,237.5,-12.5,1.0,rank by mass
+disk,48000,2115,-237.5,12.5,1.0,rank by mass
+disk,48000,2123,-212.50000000000003,12.5,1.0,rank by mass
+disk,48000,2135,-187.5,12.5,1.0,rank by mass
+disk,48000,2150,-162.50000000000003,12.5,1.0,rank by mass
+disk,48000,2166,-137.5,12.5,1.0,rank by mass
+disk,48000,2183,-112.50000000000001,12.5,1.0,rank by mass
+disk,48000,2201,-87.5,12.5,1.0,rank by mass
+disk,48000,2220,-62.5,12.5,1.0,rank by mass
+disk,48000,2240,-37.5,12.5,1.0,rank by mass
+disk,48000,2260,-12.5,12.5,1.0,rank by mass
+disk,48000,2280,12.5,12.5,1.0,rank by mass
+disk,48000,2300,37.5,12.5,1.0,rank by mass
+disk,48000,2320,62.5,12.5,1.0,rank by mass
+disk,48000,2339,87.5,12.5,1.0,rank by mass
+disk,48000,2357,112.50000000000001,12.5,1.0,rank by mass
+disk,48000,2374,137.5,12.5,1.0,rank by mass
+disk,48000,2390,162.50000000000003,12.5,1.0,rank by mass
+disk,48000,2405,187.5,12.5,1.0,rank by mass
+disk,48000,2417,212.50000000000003,12.5,1.0,rank by mass
+disk,48000,2425,237.5,12.5,1.0,rank by mass
+disk,48000,2431,-237.5,37.5,1.0,rank by mass
+disk,48000,2439,-212.50000000000003,37.5,1.0,rank by mass
+disk,48000,2450,-187.5,37.5,1.0,rank by mass
+disk,48000,2463,-162.50000000000003,37.5,1.0,rank by mass
+disk,48000,2478,-137.5,37.5,1.0,rank by mass
+disk,48000,2495,-112.50000000000001,37.5,1.0,rank by mass
+disk,48000,2513,-87.5,37.5,1.0,rank by mass
+disk,48000,2532,-62.5,37.5,1.0,rank by mass
+disk,48000,2552,-37.5,37.5,1.0,rank by mass
+disk,48000,2572,-12.5,37.5,1.0,rank by mass
+disk,48000,2592,12.5,37.5,1.0,rank by mass
+disk,48000,2612,37.5,37.5,1.0,rank by mass
+disk,48000,2632,62.5,37.5,1.0,rank by mass
+disk,48000,2651,87.5,37.5,1.0,rank by mass
+disk,48000,2669,112.50000000000001,37.5,1.0,rank by mass
+disk,48000,2686,137.5,37.5,1.0,rank by mass
+disk,48000,2701,162.50000000000003,37.5,1.0,rank by mass
+disk,48000,2714,187.5,37.5,1.0,rank by mass
+disk,48000,2725,212.50000000000003,37.5,1.0,rank by mass
+disk,48000,2733,237.5,37.5,1.0,rank by mass
+disk,48000,2738,-237.5,62.5,1.0,rank by mass
+disk,48000,2745,-212.50000000000003,62.5,1.0,rank by mass
+disk,48000,2756,-187.5,62.5,1.0,rank by mass
+disk,48000,2769,-162.50000000000003,62.5,1.0,rank by mass
+disk,48000,2784,-137.5,62.5,1.0,rank by mass
+disk,48000,2801,-112.50000000000001,62.5,1.0,rank by mass
+disk,48000,2819,-87.5,62.5,1.0,rank by mass
+disk,48000,2837,-62.5,62.5,1.0,rank by mass
+disk,48000,2856,-37.5,62.5,1.0,rank by mass
+disk,48000,2876,-12.5,62.5,1.0,rank by mass
+disk,48000,2896,12.5,62.5,1.0,rank by mass
+disk,48000,2916,37.5,62.5,1.0,rank by mass
+disk,48000,2935,62.5,62.5,1.0,rank by mass
+disk,48000,2953,87.5,62.5,1.0,rank by mass
+disk,48000,2971,112.50000000000001,62.5,1.0,rank by mass
+disk,48000,2988,137.5,62.5,1.0,rank by mass
+disk,48000,3003,162.50000000000003,62.5,1.0,rank by mass
+disk,48000,3016,187.5,62.5,1.0,rank by mass
+disk,48000,3027,212.50000000000003,62.5,1.0,rank by mass
+disk,48000,3034,237.5,62.5,1.0,rank by mass
+disk,48000,3040,-212.50000000000003,87.5,1.0,rank by mass
+disk,48000,3050,-187.5,87.5,1.0,rank by mass
+disk,48000,3063,-162.50000000000003,87.5,1.0,rank by mass
+disk,48000,3078,-137.5,87.5,1.0,rank by mass
+disk,48000,3094,-112.50000000000001,87.5,1.0,rank by mass
+disk,48000,3111,-87.5,87.5,1.0,rank by mass
+disk,48000,3129,-62.5,87.5,1.0,rank by mass
+disk,48000,3147,-37.5,87.5,1.0,rank by mass
+disk,48000,3165,-12.5,87.5,1.0,rank by mass
+disk,48000,3183,12.5,87.5,1.0,rank by mass
+disk,48000,3201,37.5,87.5,1.0,rank by mass
+disk,48000,3219,62.5,87.5,1.0,rank by mass
+disk,48000,3237,87.5,87.5,1.0,rank by mass
+disk,48000,3254,112.50000000000001,87.5,1.0,rank by mass
+disk,48000,3270,137.5,87.5,1.0,rank by mass
+disk,48000,3285,162.50000000000003,87.5,1.0,rank by mass
+disk,48000,3298,187.5,87.5,1.0,rank by mass
+disk,48000,3308,212.50000000000003,87.5,1.0,rank by mass
+disk,48000,3315,-212.50000000000003,112.50000000000001,1.0,rank by mass
+disk,48000,3323,-187.5,112.50000000000001,1.0,rank by mass
+disk,48000,3334,-162.50000000000003,112.50000000000001,1.0,rank by mass
+disk,48000,3347,-137.5,112.50000000000001,1.0,rank by mass
+disk,48000,3362,-112.50000000000001,112.50000000000001,1.0,rank by mass
+disk,48000,3378,-87.5,112.50000000000001,1.0,rank by mass
+disk,48000,3395,-62.5,112.50000000000001,1.0,rank by mass
+disk,48000,3413,-37.5,112.50000000000001,1.0,rank by mass
+disk,48000,3431,-12.5,112.50000000000001,1.0,rank by mass
+disk,48000,3449,12.5,112.50000000000001,1.0,rank by mass
+disk,48000,3467,37.5,112.50000000000001,1.0,rank by mass
+disk,48000,3485,62.5,112.50000000000001,1.0,rank by mass
+disk,48000,3502,87.5,112.50000000000001,1.0,rank by mass
+disk,48000,3518,112.50000000000001,112.50000000000001,1.0,rank by mass
+disk,48000,3533,137.5,112.50000000000001,1.0,rank by mass
+disk,48000,3546,162.50000000000003,112.50000000000001,1.0,rank by mass
+disk,48000,3557,187.5,112.50000000000001,1.0,rank by mass
+disk,48000,3565,212.50000000000003,112.50000000000001,1.0,rank by mass
+disk,48000,3572,-187.5,137.5,1.0,rank by mass
+disk,48000,3581,-162.50000000000003,137.5,1.0,rank by mass
+disk,48000,3592,-137.5,137.5,1.0,rank by mass
+disk,48000,3605,-112.50000000000001,137.5,1.0,rank by mass
+disk,48000,3620,-87.5,137.5,1.0,rank by mass
+disk,48000,3636,-62.5,137.5,1.0,rank by mass
+disk,48000,3652,-37.5,137.5,1.0,rank by mass
+disk,48000,3668,-12.5,137.5,1.0,rank by mass
+disk,48000,3684,12.5,137.5,1.0,rank by mass
+disk,48000,3700,37.5,137.5,1.0,rank by mass
+disk,48000,3716,62.5,137.5,1.0,rank by mass
+disk,48000,3732,87.5,137.5,1.0,rank by mass
+disk,48000,3747,112.50000000000001,137.5,1.0,rank by mass
+disk,48000,3760,137.5,137.5,1.0,rank by mass
+disk,48000,3771,162.50000000000003,137.5,1.0,rank by mass
+disk,48000,3780,187.5,137.5,1.0,rank by mass
+disk,48000,3785,-187.5,162.50000000000003,1.0,rank by mass
+disk,48000,3790,-162.50000000000003,162.50000000000003,1.0,rank by mass
+disk,48000,3799,-137.5,162.50000000000003,1.0,rank by mass
+disk,48000,3810,-112.50000000000001,162.50000000000003,1.0,rank by mass
+disk,48000,3823,-87.5,162.50000000000003,1.0,rank by mass
+disk,48000,3837,-62.5,162.50000000000003,1.0,rank by mass
+disk,48000,3851,-37.5,162.50000000000003,1.0,rank by mass
+disk,48000,3866,-12.5,162.50000000000003,1.0,rank by mass
+disk,48000,3882,12.5,162.50000000000003,1.0,rank by mass
+disk,48000,3897,37.5,162.50000000000003,1.0,rank by mass
+disk,48000,3911,62.5,162.50000000000003,1.0,rank by mass
+disk,48000,3925,87.5,162.50000000000003,1.0,rank by mass
+disk,48000,3938,112.50000000000001,162.50000000000003,1.0,rank by mass
+disk,48000,3949,137.5,162.50000000000003,1.0,rank by mass
+disk,48000,3958,162.50000000000003,162.50000000000003,1.0,rank by mass
+disk,48000,3963,187.5,162.50000000000003,1.0,rank by mass
+disk,48000,3965,-162.50000000000003,187.5,1.0,rank by mass
+disk,48000,3970,-137.5,187.5,1.0,rank by mass
+disk,48000,3979,-112.50000000000001,187.5,1.0,rank by mass
+disk,48000,3990,-87.5,187.5,1.0,rank by mass
+disk,48000,4002,-62.5,187.5,1.0,rank by mass
+disk,48000,4014,-37.5,187.5,1.0,rank by mass
+disk,48000,4027,-12.5,187.5,1.0,rank by mass
+disk,48000,4041,12.5,187.5,1.0,rank by mass
+disk,48000,4054,37.5,187.5,1.0,rank by mass
+disk,48000,4066,62.5,187.5,1.0,rank by mass
+disk,48000,4078,87.5,187.5,1.0,rank by mass
+disk,48000,4089,112.50000000000001,187.5,1.0,rank by mass
+disk,48000,4098,137.5,187.5,1.0,rank by mass
+disk,48000,4103,162.50000000000003,187.5,1.0,rank by mass
+disk,48000,4107,-112.50000000000001,212.50000000000003,1.0,rank by mass
+disk,48000,4114,-87.5,212.50000000000003,1.0,rank by mass
+disk,48000,4123,-62.5,212.50000000000003,1.0,rank by mass
+disk,48000,4133,-37.5,212.50000000000003,1.0,rank by mass
+disk,48000,4143,-12.5,212.50000000000003,1.0,rank by mass
+disk,48000,4153,12.5,212.50000000000003,1.0,rank by mass
+disk,48000,4163,37.5,212.50000000000003,1.0,rank by mass
+disk,48000,4173,62.5,212.50000000000003,1.0,rank by mass
+disk,48000,4182,87.5,212.50000000000003,1.0,rank by mass
+disk,48000,4189,112.50000000000001,212.50000000000003,1.0,rank by mass
+disk,48000,4194,-62.5,237.5,1.0,rank by mass
+disk,48000,4199,-37.5,237.5,1.0,rank by mass
+disk,48000,4205,-12.5,237.5,1.0,rank by mass
+disk,48000,4211,12.5,237.5,1.0,rank by mass
+disk,48000,4217,37.5,237.5,1.0,rank by mass
+disk,48000,4222,62.5,237.5,1.0,rank by mass

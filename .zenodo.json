@@ -1,15 +1,37 @@
 {
-  "title": "Pressure work at moving interfaces in coupled simulations of pebble fracture and compressible flow: numerical data and code",
+  "title": "Pressure transfer across moving fluid–solid interfaces reconstructed from material points — numerical data and code",
   "upload_type": "software",
-  "description": "Numerical results and source code for pressure transfer between a compressible gas and a fracturing solid. The examples include an independent wave solution for an elastic rod and two bonded points, and a peridynamic pebble compressed between two finite element neighbours in helium. The archive includes mesh inputs, selected time histories, scripts for comparing pressure transfer methods and checks of the reported values. All rights reserved. Public access for inspection. No open license is granted.",
+  "description": "Numerical data, source code and mesh inputs for pressure transfer between a compressible gas and a solid during fracture. The examples include an elastic rod with two bonded points, elastic contact between two spheres and a ceramic pebble compressed between two elastic neighbours in helium. This version adds the comparison of weights sampled at the middle of a step with weights integrated over the loading intervals. It includes contact force histories, the failure times of individual bond ends, the final fragment positions and code to reconstruct the separation of the pebble. All rights reserved. Public access for inspection. No open license is granted.",
   "creators": [
-    {"name": "Wang, Jian", "affiliation": "Anhui University of Science and Technology and Institute of Plasma Physics, Hefei Institutes of Physical Science, Chinese Academy of Sciences"},
-    {"name": "Gu, Jiankun", "affiliation": "Anhui University of Science and Technology"},
-    {"name": "Wu, Qigang", "affiliation": "Institute of Plasma Physics, Hefei Institutes of Physical Science, Chinese Academy of Sciences"},
-    {"name": "Lei, Mingzhun", "affiliation": "Institute of Plasma Physics, Hefei Institutes of Physical Science, Chinese Academy of Sciences"},
-    {"name": "Shen, Gang", "affiliation": "Anhui University of Science and Technology"}
+    {
+      "name": "Wang, Jian",
+      "affiliation": "Anhui University of Science and Technology and Institute of Plasma Physics, Hefei Institutes of Physical Science, Chinese Academy of Sciences"
+    },
+    {
+      "name": "Gu, Jiankun",
+      "affiliation": "Anhui University of Science and Technology"
+    },
+    {
+      "name": "Wu, Qigang",
+      "affiliation": "Institute of Plasma Physics, Hefei Institutes of Physical Science, Chinese Academy of Sciences"
+    },
+    {
+      "name": "Lei, Mingzhun",
+      "affiliation": "Institute of Plasma Physics, Hefei Institutes of Physical Science, Chinese Academy of Sciences"
+    },
+    {
+      "name": "Shen, Gang",
+      "affiliation": "Anhui University of Science and Technology"
+    }
   ],
-  "keywords": ["Peridynamics", "Finite elements", "Compressible flow", "Fracture", "Pressure work"],
+  "keywords": [
+    "Fluid–structure interaction",
+    "Pressure transfer",
+    "Peridynamics",
+    "Finite elements",
+    "Fracture"
+  ],
   "license": "other-closed",
-  "access_right": "open"
+  "access_right": "open",
+  "version": "1.1.0"
 }
